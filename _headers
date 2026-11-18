@@ -1,0 +1,8 @@
+/data.json
+  Cache-Control: public, max-age=0, must-revalidate
+/api/geo
+  Cache-Control: no-store
+/geo/*
+  Cache-Control: no-store
+/images/*
+  Cache-Control: public, max-age=604800

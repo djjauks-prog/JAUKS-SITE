@@ -1,0 +1,50 @@
+{
+ "deezer_artist_id": "130204982",
+ "spotify_artist_id": "5c2pc0IyfK0r5p9bLBIT5e",
+ "soundcloud_user_id": "313329742",
+ "soundcloud_slug": "jauks-music",
+ "youtube_channel_id": "UCfGczRwkbNySefztrAyQqxg",
+
+ "_releases_since": "Seules les sorties à partir de cette date sont affichées (les nouvelles s'ajoutent automatiquement)",
+ "releases_since": "2025-01-01",
+
+ "_exclude_releases": "Sorties Deezer à ne pas afficher (compilations, versions extended en double…)",
+ "exclude_releases": ["Extended Mix", "Gold Digger Full Tracks"],
+
+ "_release_overrides": "Corrige une sortie Deezer (ex. compilation dont seul ton titre doit apparaître)",
+ "release_overrides": {
+  "MUTAMORPHOSIS, Vol. 6": {"title": "Dark Soul", "type": "Single", "spotify": "https://open.spotify.com/track/3QcBCuAfhNz1xoaw7CNsd5"}
+ },
+
+ "_exclude_remixes": "Remixes SoundCloud à ne pas afficher (un mot du titre suffit)",
+ "exclude_remixes": ["All In"],
+
+ "_remix_keywords": "Un titre SoundCloud contenant un de ces mots est classé dans Remixes & Edits",
+ "remix_keywords": "remix|edit|bootleg|flip|rework|vip",
+
+ "_extra_remixes": "Remixes publiés sur le compte d'un autre artiste (absents de ton flux SoundCloud)",
+ "extra_remixes": [
+  {"title": "JAUKS & Paul Skye - If I Lose Myself (Remix) [FREE DL]", "date": "2026-09-11", "cover": "https://i1.sndcdn.com/artworks-FxYZqestbF8NCVvC-mC4jdw-t500x500.jpg", "url": "https://soundcloud.com/paul-sky-308277438/jauks-paulskye-if-i-lose-1", "free": true}
+ ],
+
+ "_manual_followers": "Réseaux sans API gratuite (Instagram, TikTok, Facebook, Spotify sans clés). Valeur provisoire = 12 000 (presskit) moins les comptes suivis automatiquement. Remplace par tes vrais chiffres, ex. {\"instagram\": 5000, \"tiktok\": 900}",
+ "manual_followers": {
+  "autres": 6086
+ },
+
+ "_manual_stats": "Aucune plateforme ne donne le total de streams via une API publique : à mettre à jour à la main",
+ "manual_stats": {"streams": "450K+", "countries": "120+", "supports": "5000+"},
+
+ "_spotify_links": "Liens Spotify connus (sinon le site renvoie vers Deezer). Inutile si tu ajoutes les clés Spotify.",
+ "spotify_links": {
+  "Producer": "https://open.spotify.com/album/3IgVAaGmvQ9rlCHXndE9L1",
+  "Riders": "https://open.spotify.com/album/5t8UcCzwzpCPxqVHe6PMQa",
+  "In My Mind": "https://open.spotify.com/album/4XO7pDPzIqA67sgX1bzkP9",
+  "Bassline Odyssey": "https://open.spotify.com/album/1khqP9oeCEyKcac7l9YJiR",
+  "Overload": "https://open.spotify.com/album/553mTJFZ7QnwLjdwuklJUU",
+  "Fade Away": "https://open.spotify.com/album/7oZYsNsxDlvvid3XjXP7Bd",
+  "Flipside": "https://open.spotify.com/album/00DqawDOUADW6KtbPHKDBB",
+  "TURN UP THE VOLUME": "https://open.spotify.com/album/3OBpPaXwvbi9kYBblwywkc",
+  "You Want Dirty": "https://open.spotify.com/album/0Jpv9AgiXIbHxubRO0Zc4x"
+ }
+}

@@ -1,0 +1,395 @@
+{
+ "updated": "2026-11-18T03:37:22+00:00",
+ "stats": {
+  "followers": 12000,
+  "sources": {
+   "soundcloud": 5564,
+   "youtube": 269,
+   "deezer": 81,
+   "autres": 6086
+  },
+  "songstats": false,
+  "streams": "450K+",
+  "countries": "120+",
+  "supports": "5000+",
+  "releases": 7
+ },
+ "releases": [
+  {
+   "title": "Producer",
+   "type": "Single",
+   "date": "2026-11-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5224ce4103a4f894f8aa5fb201a71cf5/1000x1000-000000-80-0-0.jpg",
+   "url": "https://www.deezer.com/album/1117923202",
+   "spotify": "https://open.spotify.com/album/3IgVAaGmvQ9rlCHXndE9L1"
+  },
+  {
+   "title": "Riders",
+   "type": "Single",
+   "date": "2026-10-23",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/03195c64eb06beff37eb172957ff70df/1000x1000-000000-80-0-0.jpg",
+   "url": "https://www.deezer.com/album/1111906802",
+   "spotify": "https://open.spotify.com/album/5t8UcCzwzpCPxqVHe6PMQa"
+  },
+  {
+   "title": "Fade Away",
+   "type": "Single",
+   "date": "2026-09-25",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b5cccac03170bacc0a5cacded76e6e5/1000x1000-000000-80-0-0.jpg",
+   "url": "https://www.deezer.com/album/1081907722",
+   "spotify": "https://open.spotify.com/album/7oZYsNsxDlvvid3XjXP7Bd"
+  },
+  {
+   "title": "In My Mind",
+   "type": "Single",
+   "date": "2026-08-07",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e06d515d95ddf231eeb5162147e001c8/1000x1000-000000-80-0-0.jpg",
+   "url": "https://www.deezer.com/album/1023759071",
+   "spotify": "https://open.spotify.com/album/4XO7pDPzIqA67sgX1bzkP9"
+  },
+  {
+   "title": "Overload",
+   "type": "Single",
+   "date": "2026-03-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b499c7678702ae60deed1631b106681/1000x1000-000000-80-0-0.jpg",
+   "url": "https://www.deezer.com/album/931981031",
+   "spotify": "https://open.spotify.com/album/553mTJFZ7QnwLjdwuklJUU"
+  },
+  {
+   "title": "TURN UP THE VOLUME",
+   "type": "Single",
+   "date": "2025-09-26",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcc25f7d6cb8a682f0c5af4e53d6e8d0/1000x1000-000000-80-0-0.jpg",
+   "url": "https://www.deezer.com/album/825609961",
+   "spotify": "https://open.spotify.com/album/3OBpPaXwvbi9kYBblwywkc"
+  },
+  {
+   "title": "Dark Soul",
+   "type": "Single",
+   "date": "2025-08-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bd6c76d76048ebb7ecffba943c991dfb/1000x1000-000000-80-0-0.jpg",
+   "url": "https://www.deezer.com/album/802959851",
+   "spotify": "https://open.spotify.com/track/3QcBCuAfhNz1xoaw7CNsd5"
+  }
+ ],
+ "remixes": [
+  {
+   "title": "DAVID GUETTA & SIA - TITANIUM (JAUKS HARD TECHNO EDIT) [FREE DL]",
+   "date": "2026-10-16",
+   "cover": "https://i1.sndcdn.com/artworks-gAF6sHzFyyZsRFFZ-zxuwEw-t500x500.jpg",
+   "url": "https://soundcloud.com/jauks-music/david-guetta-sia-titanium",
+   "free": true
+  },
+  {
+   "title": "JAUKS & Paul Skye - If I Lose Myself (Remix) [FREE DL]",
+   "date": "2026-09-11",
+   "cover": "https://i1.sndcdn.com/artworks-FxYZqestbF8NCVvC-mC4jdw-t500x500.jpg",
+   "url": "https://soundcloud.com/paul-sky-308277438/jauks-paulskye-if-i-lose-1",
+   "free": true
+  },
+  {
+   "title": "DEPECHE MODE - ENJOY THE SILENCE (JAUKS HARD TECHNO EDIT) FREE DL",
+   "date": "2026-01-30",
+   "cover": "https://i1.sndcdn.com/artworks-uzbN5UsigDa3dYHt-82fJHQ-t500x500.png",
+   "url": "https://soundcloud.com/jauks-music/depeche-mode-enjoy-the-silence-jauks-hard-techno-edit-free-dl",
+   "free": true
+  },
+  {
+   "title": "DJ SNAKE & ZOMBOY - QUIET STORM (JAUKS & FNRZ HARD TECHNO EDIT) FREE DL",
+   "date": "2025-12-26",
+   "cover": "https://i1.sndcdn.com/artworks-Myu9dMf4WSzugy8s-Te1DfQ-t500x500.png",
+   "url": "https://soundcloud.com/jauks-music/dj-snake-zomboy-quiet-storm",
+   "free": true
+  },
+  {
+   "title": "MARTIN GARRIX & MOTI - VIRUS (JAUKS HARD TECHNO EDIT) FREE DL",
+   "date": "2025-11-07",
+   "cover": "https://i1.sndcdn.com/artworks-VYgiAxiupq9rDssX-RNtl6w-t500x500.png",
+   "url": "https://soundcloud.com/jauks-music/martin-garrix-moti-virus-jauks-hard-techno-edit-free-dl",
+   "free": true
+  },
+  {
+   "title": "DESTINATION CALABRIA (JAUKS HARD TECHNO REMIX) FREE DL",
+   "date": "2025-07-25",
+   "cover": "https://i1.sndcdn.com/artworks-08EkRAoIkFZ7sA1I-aUafvw-t500x500.png",
+   "url": "https://soundcloud.com/jauks-music/alex-gaudino-ft-christal-waters-destination-calabria-jauks-hard-edit-free-dl-extended",
+   "free": true
+  }
+ ],
+ "shows": [
+  {
+   "date": "2026-12-04",
+   "time": "23:00",
+   "name": "Frixion X Gønexyøn : So Juice, Vido, Jauks, Peekzt",
+   "city": "Villeurbanne",
+   "country": "FR",
+   "url": "https://shotgun.live/fr/events/frixionroom45-6",
+   "flyer": "images/flyers/frixionroom45-6.jpg"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "22:00",
+   "name": "Wake Up X Cage",
+   "city": "Strasbourg",
+   "country": "FR",
+   "url": "https://shotgun.live/fr/events/wake-up-x-cage",
+   "flyer": "images/flyers/wake-up-x-cage.jpg"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "23:59",
+   "name": "Nrv #19 : Jauks / Egone / See Rose",
+   "city": "Rochecorbon",
+   "country": "FR",
+   "url": "https://shotgun.live/fr/events/nrv19",
+   "flyer": "images/flyers/nrv19.jpg"
+  }
+ ],
+ "past_shows": [
+  {
+   "date": "2026-11-05",
+   "name": "Techno Tank : Jauks & Mounem",
+   "venue": "Tank",
+   "flyer": "images/flyers/technotank-55.jpg",
+   "url": "https://shotgun.live/fr/events/technotank-55"
+  },
+  {
+   "date": "2026-10-31",
+   "name": "A5km-Blaame-Jauks-Kataouchee",
+   "venue": "Wë Event Area - Le Titan",
+   "flyer": "images/flyers/a5km-blaame-jauks.jpg",
+   "url": "https://shotgun.live/fr/events/a5km-blaame-jauks"
+  },
+  {
+   "date": "2026-10-29",
+   "name": "Jeudi Techno : Prologue X Arena",
+   "venue": "ARÈNE CLUB",
+   "flyer": "images/flyers/jeudi-techno-prologue-x-arena.jpg",
+   "url": "https://shotgun.live/fr/events/jeudi-techno-prologue-x-arena"
+  },
+  {
+   "date": "2026-10-27",
+   "name": "Ipn X Whynot? : Techno II",
+   "venue": "Aix-En-Provence",
+   "flyer": "images/flyers/ipn-x-whynot-techno-ii.jpg",
+   "url": "https://shotgun.live/fr/events/ipn-x-whynot-techno-ii"
+  },
+  {
+   "date": "2026-10-23",
+   "name": "This Is Rave (Hard Techno Edition) : Bab', Jauks & More",
+   "venue": "Le Petit Salon",
+   "flyer": "images/flyers/this-is-rave-bab-jauks-and-more.jpg",
+   "url": "https://shotgun.live/fr/events/this-is-rave-bab-jauks-and-more"
+  },
+  {
+   "date": "2026-10-02",
+   "name": "100%Rave Toulouse",
+   "venue": "LE CUBE",
+   "flyer": "images/flyers/100-rave-toulouse.jpg",
+   "url": "https://shotgun.live/fr/events/100-rave-toulouse"
+  },
+  {
+   "date": "2026-09-25",
+   "name": "Epiknes X Cluster",
+   "venue": "La Rhapsodie",
+   "flyer": "images/flyers/epiknes-x-cluster.jpg",
+   "url": "https://shotgun.live/fr/events/epiknes-x-cluster"
+  },
+  {
+   "date": "2026-09-05",
+   "name": "Poupinela/ Jauks/ Mondello",
+   "venue": "Wë Event Area - Le Titan",
+   "flyer": "images/flyers/poupinela-jauks-mondello.jpg",
+   "url": "https://shotgun.live/fr/events/poupinela-jauks-mondello"
+  },
+  {
+   "date": "2026-09-04",
+   "name": "Dimension",
+   "venue": "L'Avenue 45 Restaurant - Terrasse - Club",
+   "flyer": "images/flyers/dimensioncoil.jpg",
+   "url": "https://shotgun.live/fr/events/dimensioncoil"
+  },
+  {
+   "date": "2026-08-28",
+   "name": "The Cage W: Rdo, Mondello, Kruella, Jauks",
+   "venue": "Studio Saglio",
+   "flyer": "images/flyers/the-cage-w-rdo-mondello-kruella-jauks.jpg",
+   "url": "https://shotgun.live/fr/events/the-cage-w-rdo-mondello-kruella-jauks"
+  },
+  {
+   "date": "2026-08-06",
+   "name": "Techno Tank : Jauks Invite Westfall, Dags & Nxface",
+   "venue": "Tank",
+   "flyer": "images/flyers/technotank-42.jpg",
+   "url": "https://shotgun.live/fr/events/technotank-42"
+  },
+  {
+   "date": "2026-07-13",
+   "name": "Wake Up X Cario Club Open Air",
+   "venue": "Le Cario Club",
+   "flyer": "images/flyers/wake-up-x-cario-club-open-air.jpg",
+   "url": "https://shotgun.live/fr/events/wake-up-x-cario-club-open-air"
+  },
+  {
+   "date": "2026-07-04",
+   "name": "Kodz Open Air X Wake Up (Day + Night)",
+   "venue": "Kodz",
+   "flyer": "images/flyers/kodzopenair-wakeup.jpg",
+   "url": "https://shotgun.live/fr/events/kodzopenair-wakeup"
+  },
+  {
+   "date": "2026-06-05",
+   "name": "Frixion : Neon Graveyard, Ben Techy, Jauks...",
+   "venue": "L'Avenue 45 Restaurant - Terrasse - Club",
+   "flyer": "images/flyers/frixionroom45-2.jpg",
+   "url": "https://shotgun.live/fr/events/frixionroom45-2"
+  },
+  {
+   "date": "2026-05-16",
+   "name": "Ritual_01",
+   "venue": "La Manoque",
+   "flyer": "images/flyers/ritual-01.jpg",
+   "url": "https://shotgun.live/fr/events/ritual-01"
+  },
+  {
+   "date": "2026-05-07",
+   "name": "Techno Tank Édition Pyjama Party : Denis Dekay & Jauks",
+   "venue": "Tank",
+   "flyer": "images/flyers/technotank-28.jpg",
+   "url": "https://shotgun.live/fr/events/technotank-28"
+  },
+  {
+   "date": "2026-01-22",
+   "name": "Techno Tank : Jauks & Vtek",
+   "venue": "Tank",
+   "flyer": "images/flyers/technotank-13.jpg",
+   "url": "https://shotgun.live/fr/events/technotank-13"
+  },
+  {
+   "date": "2026-01-17",
+   "name": "1 Year Anniversary : Oracle X Versity (Face To Face Format)",
+   "venue": "MacBAR - Musée d'art contemporain",
+   "flyer": "images/flyers/1-year-anniversary-f-2-f-takeover-oracle-x-versity.jpg",
+   "url": "https://shotgun.live/fr/events/1-year-anniversary-f-2-f-takeover-oracle-x-versity"
+  },
+  {
+   "date": "2025-11-29",
+   "name": "You Can Rave XXL [Boiler Stage] au Sound Factory",
+   "venue": "Sound Factory",
+   "flyer": "images/flyers/you-can-rave-xxl-boiler-stage-au-sound-factory.jpg",
+   "url": "https://shotgun.live/fr/events/you-can-rave-xxl-boiler-stage-au-sound-factory"
+  },
+  {
+   "date": "2025-11-20",
+   "name": "Hard Techno Pur & Dur : Jauks - Yroma",
+   "venue": "MY HOUSE",
+   "flyer": "images/flyers/hard-techno-pur-dur-jauks-yroma.jpg",
+   "url": "https://shotgun.live/fr/events/hard-techno-pur-dur-jauks-yroma"
+  },
+  {
+   "date": "2025-11-14",
+   "name": "Eurodance Boiler XXL : Palø - Coil - Jauks - Jkrb - Boots...",
+   "venue": "L'Avenue 45 Restaurant - Terrasse - Club",
+   "flyer": "images/flyers/eurodance-avenue45-boilerxxl.jpg",
+   "url": "https://shotgun.live/fr/events/eurodance-avenue45-boilerxxl"
+  },
+  {
+   "date": "2025-11-08",
+   "name": "Back 2 Rage",
+   "venue": "Lyon",
+   "flyer": "images/flyers/back-2-rage.jpg",
+   "url": "https://shotgun.live/fr/events/back-2-rage"
+  },
+  {
+   "date": "2025-11-06",
+   "name": "Boiler Queen Invite: Jauks & Rage - Hard Techno",
+   "venue": "Lyon",
+   "flyer": "images/flyers/boiler-queen-invite-jauks-rage-hard-techno.jpg",
+   "url": "https://shotgun.live/fr/events/boiler-queen-invite-jauks-rage-hard-techno"
+  },
+  {
+   "date": "2025-10-31",
+   "name": "La Générale - Valence Horror Story 2025",
+   "venue": "Valence",
+   "flyer": "images/flyers/la-generale-valence-horror-story-2025.jpg",
+   "url": "https://shotgun.live/fr/events/la-generale-valence-horror-story-2025"
+  },
+  {
+   "date": "2025-10-04",
+   "name": "Jauks",
+   "venue": "Le Middle Night",
+   "flyer": "images/flyers/jauks.jpg",
+   "url": "https://shotgun.live/fr/events/jauks"
+  },
+  {
+   "date": "2025-09-20",
+   "name": "12h Of Versus : Oracle Vs Versity W/ Tassery, Jauks & More",
+   "venue": "L'Usine",
+   "flyer": "images/flyers/12h-versus-oracle-versity.jpg",
+   "url": "https://shotgun.live/fr/events/12h-versus-oracle-versity"
+  },
+  {
+   "date": "2025-08-31",
+   "name": "Inda'beach Party",
+   "venue": "Le Lavandou",
+   "flyer": "images/flyers/inda-beach-party-dim-31-aout.jpg",
+   "url": "https://shotgun.live/fr/events/inda-beach-party-dim-31-aout"
+  },
+  {
+   "date": "2025-07-18",
+   "name": "Frontal X Frixion",
+   "venue": "L'Avenue 45 Restaurant - Terrasse - Club",
+   "flyer": "images/flyers/frixionxfrontal.jpg",
+   "url": "https://shotgun.live/fr/events/frixionxfrontal"
+  },
+  {
+   "date": "2025-06-20",
+   "name": "Reborn : Uphoria, Skeptx, Jauks, Dahlia Haze",
+   "venue": "Mélomane Club",
+   "flyer": "images/flyers/reborn-uphoria-skeptx-jauks-dahlia-haze-dj-contest.jpg",
+   "url": "https://shotgun.live/fr/events/reborn-uphoria-skeptx-jauks-dahlia-haze-dj-contest"
+  },
+  {
+   "date": "2025-06-14",
+   "name": "Ravolt – By Hard Civilization",
+   "venue": "Little Pub Lyon",
+   "flyer": "images/flyers/rav-olt.jpg",
+   "url": "https://shotgun.live/fr/events/rav-olt"
+  },
+  {
+   "date": "2025-05-24",
+   "name": "Techno Flower 2.0",
+   "venue": "Agen Agora",
+   "flyer": "images/flyers/techno-flower-2-0.jpg",
+   "url": "https://shotgun.live/fr/events/techno-flower-2-0"
+  },
+  {
+   "date": "2025-05-22",
+   "name": "Frixion",
+   "venue": "Hell's Kitchen",
+   "flyer": "images/flyers/frixion-3.jpg",
+   "url": "https://shotgun.live/fr/events/frixion-3"
+  },
+  {
+   "date": "2025-05-16",
+   "name": "Eurodance - Boiler XXL 2",
+   "venue": "L'Avenue 45 Restaurant - Terrasse - Club",
+   "flyer": "images/flyers/eurodance-boiler.jpg",
+   "url": "https://shotgun.live/fr/events/eurodance-boiler"
+  },
+  {
+   "date": "2024-10-26",
+   "name": "Drift #4 W/ Jauks, Heliant, Anbnfd & Phase Crew",
+   "venue": "Péniche Loupika",
+   "flyer": "images/flyers/drift-4.jpg",
+   "url": "https://shotgun.live/fr/events/drift-4"
+  },
+  {
+   "date": "2023-06-01",
+   "name": "Speed #4 [Break, Tech & Bass House]",
+   "venue": "Terminal Club",
+   "flyer": "images/flyers/speed-4-break-tech-bass-house.jpg",
+   "url": "https://shotgun.live/fr/events/speed-4-break-tech-bass-house"
+  }
+ ]
+}

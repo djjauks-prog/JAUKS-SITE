@@ -1,0 +1,3 @@
+# Détection du pays par Netlify : France -> FR, reste du monde -> EN
+/api/geo  /geo/fr.json     200  Country=fr
+/api/geo  /geo/other.json  200

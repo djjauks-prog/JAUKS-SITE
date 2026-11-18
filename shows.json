@@ -1,0 +1,29 @@
+[
+ {
+  "date": "2026-12-04",
+  "time": "23:00",
+  "name": "Frixion X Gønexyøn : So Juice, Vido, Jauks, Peekzt",
+  "city": "Villeurbanne",
+  "country": "FR",
+  "url": "https://shotgun.live/fr/events/frixionroom45-6",
+  "flyer": "images/flyers/frixionroom45-6.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "22:00",
+  "name": "Wake Up X Cage",
+  "city": "Strasbourg",
+  "country": "FR",
+  "url": "https://shotgun.live/fr/events/wake-up-x-cage",
+  "flyer": "images/flyers/wake-up-x-cage.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "23:59",
+  "name": "Nrv #19 : Jauks / Egone / See Rose",
+  "city": "Rochecorbon",
+  "country": "FR",
+  "url": "https://shotgun.live/fr/events/nrv19",
+  "flyer": "images/flyers/nrv19.jpg"
+ }
+]
