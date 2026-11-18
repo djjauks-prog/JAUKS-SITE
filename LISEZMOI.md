@@ -30,7 +30,9 @@ Quand une date de `shows.json` est passée, elle bascule toute seule dans les sh
 Pense à ajouter `"flyer": "images/flyers/nom.jpg"` quand tu ajoutes une date.
 
 ## Shop
-L'onglet Shop affiche simplement « À venir » en grand, en attendant le merch et les plugins.
+La section Shop vend le plugin **DarkLoop** via Gumroad (paiement, TVA, téléchargement) : djjauks.gumroad.com/l/darkloop.
+- Lien d'achat et prix : `SITE.darkloop` en haut du script de `index.html`.
+- Textes FR / EN : clés `dl_*` dans l'objet `T`. Capture : `images/darkloop.jpg`.
 
 ## Liens Instagram
 Labels et artistes « supports » ouvrent leur Instagram (`SITE.labels` / `SITE.supports` dans `index.html`, 3e valeur).

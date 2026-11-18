@@ -330,6 +330,16 @@ section{padding:130px 0;position:relative}
 .sup:hover img{filter:none;transform:rotate(-8deg) scale(1.08)}
 
 /* ---------- Shop ---------- */
+.plug{margin-top:56px;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,4vw,56px);align-items:center;border:1px solid var(--line);border-radius:22px;background:var(--card);padding:clamp(20px,3vw,36px)}
+.plug-shot{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.plug-info h3{font-size:clamp(44px,5vw,72px);margin:22px 0 14px}
+.plug-info h3 em{font-style:normal;font-weight:300;color:var(--acc)}
+.plug-info p{color:#c7cfd5;max-width:460px}
+.plug-info ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px;color:var(--mute);font:400 13px var(--mono)}
+.plug-info li::before{content:"— ";color:var(--acc)}
+.plug-buy{display:flex;align-items:center;gap:22px;margin:28px 0 12px;flex-wrap:wrap}
+.plug-price{font:900 clamp(34px,4vw,48px) var(--disp);color:var(--txt)}
+.plug-info small{color:var(--mute);font:400 11px var(--mono);letter-spacing:.06em}
 .shop-box{margin-top:56px;border:1px solid var(--line);background:var(--card);padding:clamp(32px,5vw,64px);max-width:1060px;position:relative;overflow:hidden}
 .shop-box::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(189,243,251,.06) 50%,transparent 70%);transform:translateX(-100%);animation:sheen 6s ease-in-out infinite}
 @keyframes sheen{60%,100%{transform:translateX(100%)}}
@@ -404,7 +414,7 @@ footer > .wrap > img{height:18px;width:auto}
   .burger{display:block}
   .socials-top a{width:30px;height:30px}
   .socials-top svg{width:14px;height:14px}
-  .bio-grid,.featured,.book-grid,.shop-grid,.played{grid-template-columns:1fr;gap:50px}
+  .bio-grid,.featured,.book-grid,.shop-grid,.played,.plug{grid-template-columns:1fr;gap:50px}
   .stats{grid-template-columns:repeat(2,1fr)}
   .stats>div:nth-child(2){border-right:0}
   .stats>div:nth-child(-n+2){border-bottom:1px solid var(--line)}
@@ -443,6 +453,8 @@ footer > .wrap > img{height:18px;width:auto}
    ============================================================ */
 const SITE = {
   booking: { agency: "Wake Up Agency", email: "agency@wake-up-event.com" },
+  // Plugin DarkLoop : lien du produit Gumroad (onglet Share) et prix affiché
+  darkloop: { checkout: "https://djjauks.gumroad.com/l/darkloop", price: "5 €" },
   shotgun: "https://shotgun.live/fr/artists/jauks-music",
   video: { youtubeId: "5wxrFyvhP_c", title: "JAUKS — Live set" },
   // [nom, logo, Instagram]
@@ -502,6 +514,9 @@ const T = {
     no_dates:"Aucune date annoncée pour le moment. Suis JAUKS sur Shotgun pour être prévenu.",
     past_title:"Shows <em>passés</em>", past_note:"Chaque soirée, son flyer.", show_more:"Voir plus de flyers", shared_title:"A partagé la scène avec", hl_title:"Shows marquants",
     sup_kicker:"Supported by", sup_title:"Ils jouent <em>mes tracks</em>", sup_text:"Des artistes majeurs de la scène hard techno ont joué les productions de JAUKS dans leurs sets.",
+    dl_pitch:"Bloque un bout de ta piste en boucle, calé sur le tempo, et accélère-la jusqu'à x16 avec un seul gros potard à automatiser. Le plugin que j'utilise pour mes montées.",
+    dl_feats:"<li>Boucle de 1/32 à 2 mesures, synchro au tempo</li><li>Accélération 0 → 100 % (x1 à x16), automatisable</li><li>Avec ou sans pitch</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
+    dl_buy:"Acheter", dl_note:"Paiement sécurisé · Téléchargement immédiat · Ableton, FL Studio, Logic, Cubase, Bitwig…",
     shop_kicker:"Shop", shop_msg:"Le shop JAUKS arrive bientôt : merch et plugins. Reste connecté sur les réseaux pour le lancement.", soon_big:"À <em>venir</em>", shop_title:"Le <em>shop</em>", shop_text:"Merch officiel et plugins audio JAUKS arrivent bientôt ici.",
     merch_t:"Merch", merch_p:"T-shirts, hoodies et accessoires Dark Soul in Hard Beats.", plug_t:"Plugins", plug_p:"Des outils créés par un DJ, pour les producteurs. Tourne les potards ↕", soon:"À venir",
     notify_ph:"Ton email pour être prévenu", notify_btn:"Me prévenir", notify_ok:"C'est noté, tu seras prévenu à l'ouverture du shop !", notify_err:"L'inscription a échoué, réessaie plus tard.",
@@ -527,6 +542,9 @@ const T = {
     no_dates:"No upcoming shows announced yet. Follow JAUKS on Shotgun to get notified.",
     past_title:"Past <em>shows</em>", past_note:"Every night, one flyer.", show_more:"Show more flyers", shared_title:"Shared the stage with", hl_title:"Key shows",
     sup_kicker:"Supported by", sup_title:"They play <em>my tracks</em>", sup_text:"Major names of the hard techno scene have played JAUKS's productions in their sets.",
+    dl_pitch:"Freeze a slice of your track into a tempo-synced loop and speed it up to x16 with one big automatable knob. The plugin I use for my build-ups.",
+    dl_feats:"<li>Loop from 1/32 to 2 bars, tempo-synced</li><li>Acceleration 0 → 100 % (x1 to x16), automatable</li><li>With or without pitch</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
+    dl_buy:"Buy now", dl_note:"Secure checkout · Instant download · Ableton, FL Studio, Logic, Cubase, Bitwig…",
     shop_kicker:"Shop", shop_msg:"The JAUKS shop is on its way: merch and plugins. Stay tuned on socials for the launch.", soon_big:"Coming <em>soon</em>", shop_title:"The <em>shop</em>", shop_text:"Official JAUKS merch and audio plugins are coming soon.",
     merch_t:"Merch", merch_p:"Dark Soul in Hard Beats tees, hoodies and accessories.", plug_t:"Plugins", plug_p:"Tools made by a DJ, for producers. Turn the knobs ↕", soon:"Coming soon",
     notify_ph:"Your email to get notified", notify_btn:"Notify me", notify_ok:"Got it, you'll be notified when the shop opens!", notify_err:"Sign-up failed, please try again later.",
@@ -681,10 +699,20 @@ const T = {
   <div class="wrap">
     <span class="kicker">JAUKS Store</span>
     <h2 class="split">Shop</h2>
-    <div class="shop-box reveal">
-      <span class="soon-tag" data-t="soon"></span>
-      <p data-t="shop_msg"></p>
-    </div>
+    <article class="plug reveal">
+      <img class="plug-shot" src="images/darkloop.jpg" width="1520" height="880" loading="lazy" alt="DarkLoop plugin interface">
+      <div class="plug-info">
+        <span class="soon-tag">Plugin · VST3 / AU</span>
+        <h3>Dark<em>loop</em></h3>
+        <p data-t="dl_pitch"></p>
+        <ul data-t="dl_feats"></ul>
+        <div class="plug-buy">
+          <b class="plug-price" id="dlPrice"></b>
+          <a class="btn acc mag" id="dlBuy" href="https://djjauks.gumroad.com/l/darkloop" data-gumroad-overlay-checkout="true" data-t="dl_buy"></a>
+        </div>
+        <small data-t="dl_note"></small>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -795,6 +823,8 @@ function setLang(l) {
   $('#fLang').value = l;
   $$('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
   $$('[data-t]').forEach(el => el.innerHTML = t(el.dataset.t));
+  document.getElementById('dlBuy').href = SITE.darkloop.checkout;
+  document.getElementById('dlPrice').textContent = SITE.darkloop.price;
   $$('h2.split').forEach(el => { el.dataset.raw ??= el.innerHTML; if (!el.dataset.t) el.innerHTML = el.dataset.raw; splitText(el); });
   renderAll();
   observe();
@@ -1047,5 +1077,6 @@ function runLoader() {
   $$('.count').forEach(el => countIO.observe(el));
 })();
 </script>
+<script src="https://gumroad.com/js/gumroad.js" defer></script>
 </body>
 </html>
