@@ -334,6 +334,7 @@ section{padding:130px 0;position:relative}
 .plug-shot{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55)}
 .plug-info h3{font-size:clamp(44px,5vw,72px);margin:22px 0 14px}
 .plug-info h3 em{font-style:normal;font-weight:300;color:var(--acc)}
+.plug-info h3.long{font-size:clamp(28px,3.6vw,56px)} /* longer names keep the same image size */
 .plug-info p{color:#c7cfd5;max-width:460px}
 .plug-info ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px;color:var(--mute);font:400 13px var(--mono)}
 .plug-info li::before{content:"— ";color:var(--acc)}
@@ -455,6 +456,8 @@ const SITE = {
   booking: { agency: "Wake Up Agency", email: "agency@wake-up-event.com" },
   // Plugin DarkLoop : lien du produit Gumroad (onglet Share) et prix affiché
   darkloop: { checkout: "https://djjauks.gumroad.com/l/darkloop", price: "5 €" },
+  // Plugin DarkPsyRoll : idem
+  darkpsyroll: { checkout: "https://djjauks.gumroad.com/l/darkpsyroll", price: "5 €" },
   shotgun: "https://shotgun.live/fr/artists/jauks-music",
   video: { youtubeId: "5wxrFyvhP_c", title: "JAUKS — Live set" },
   // [nom, logo, Instagram]
@@ -516,6 +519,9 @@ const T = {
     sup_kicker:"Supported by", sup_title:"Ils jouent <em>mes tracks</em>", sup_text:"Des artistes majeurs de la scène hard techno ont joué les productions de JAUKS dans leurs sets.",
     dl_pitch:"Bloque un bout de ta piste en boucle, calé sur le tempo, et accélère-la jusqu'à x16 avec un seul gros potard à automatiser. Le plugin que j'utilise pour mes montées.",
     dl_feats:"<li>Boucle de 1/32 à 2 mesures, synchro au tempo</li><li>Accélération 0 → 100 % (x1 à x16), automatisable</li><li>Avec ou sans pitch</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
+    dp_pitch:"Le synthé de basse psy pour la hard techno. Tu poses une note, il roule : basse psy calée sur le tempo, sidechain dessiné à la souris et 23 presets prêts pour le club.",
+    dp_feats:"<li>3 motifs : 1/16 roll, gallop, offbeat, automatisables</li><li>6 sons + GRAIN, le grain râpeux des psy actuelles</li><li>Transient au choix ou importé, sidechain façon LFOTool</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
+    dp_note:"Paiement sécurisé · Téléchargement immédiat · FL Studio, Ableton, Logic, Cubase, Bitwig…",
     dl_buy:"Acheter", dl_note:"Paiement sécurisé · Téléchargement immédiat · Ableton, FL Studio, Logic, Cubase, Bitwig…",
     shop_kicker:"Shop", shop_msg:"Le shop JAUKS arrive bientôt : merch et plugins. Reste connecté sur les réseaux pour le lancement.", soon_big:"À <em>venir</em>", shop_title:"Le <em>shop</em>", shop_text:"Merch officiel et plugins audio JAUKS arrivent bientôt ici.",
     merch_t:"Merch", merch_p:"T-shirts, hoodies et accessoires Dark Soul in Hard Beats.", plug_t:"Plugins", plug_p:"Des outils créés par un DJ, pour les producteurs. Tourne les potards ↕", soon:"À venir",
@@ -544,6 +550,9 @@ const T = {
     sup_kicker:"Supported by", sup_title:"They play <em>my tracks</em>", sup_text:"Major names of the hard techno scene have played JAUKS's productions in their sets.",
     dl_pitch:"Freeze a slice of your track into a tempo-synced loop and speed it up to x16 with one big automatable knob. The plugin I use for my build-ups.",
     dl_feats:"<li>Loop from 1/32 to 2 bars, tempo-synced</li><li>Acceleration 0 → 100 % (x1 to x16), automatable</li><li>With or without pitch</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
+    dp_pitch:"The psy bass synth for hard techno. Hold one note and it rolls: a tempo-synced psy bassline, a sidechain curve you draw with the mouse and 23 club-ready presets.",
+    dp_feats:"<li>3 patterns: 1/16 roll, gallop, offbeat, automatable</li><li>6 sounds + GRAIN, the raspy grit of today's psy basses</li><li>Built-in or imported transients, LFOTool-style sidechain</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
+    dp_note:"Secure checkout · Instant download · FL Studio, Ableton, Logic, Cubase, Bitwig…",
     dl_buy:"Buy now", dl_note:"Secure checkout · Instant download · Ableton, FL Studio, Logic, Cubase, Bitwig…",
     shop_kicker:"Shop", shop_msg:"The JAUKS shop is on its way: merch and plugins. Stay tuned on socials for the launch.", soon_big:"Coming <em>soon</em>", shop_title:"The <em>shop</em>", shop_text:"Official JAUKS merch and audio plugins are coming soon.",
     merch_t:"Merch", merch_p:"Dark Soul in Hard Beats tees, hoodies and accessories.", plug_t:"Plugins", plug_p:"Tools made by a DJ, for producers. Turn the knobs ↕", soon:"Coming soon",
@@ -713,6 +722,20 @@ const T = {
         <small data-t="dl_note"></small>
       </div>
     </article>
+    <article class="plug reveal">
+      <img class="plug-shot" src="images/darkpsyroll.jpg" width="1520" height="989" loading="lazy" alt="DarkPsyRoll plugin interface">
+      <div class="plug-info">
+        <span class="soon-tag">Plugin · VST3 / AU</span>
+        <h3 class="long">Dark<em>psyroll</em></h3>
+        <p data-t="dp_pitch"></p>
+        <ul data-t="dp_feats"></ul>
+        <div class="plug-buy">
+          <b class="plug-price" id="dpPrice"></b>
+          <a class="btn acc mag" id="dpBuy" href="https://djjauks.gumroad.com/l/darkpsyroll" data-gumroad-overlay-checkout="true" data-t="dl_buy"></a>
+        </div>
+        <small data-t="dp_note"></small>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -825,6 +848,8 @@ function setLang(l) {
   $$('[data-t]').forEach(el => el.innerHTML = t(el.dataset.t));
   document.getElementById('dlBuy').href = SITE.darkloop.checkout;
   document.getElementById('dlPrice').textContent = SITE.darkloop.price;
+  document.getElementById('dpBuy').href = SITE.darkpsyroll.checkout;
+  document.getElementById('dpPrice').textContent = SITE.darkpsyroll.price;
   $$('h2.split').forEach(el => { el.dataset.raw ??= el.innerHTML; if (!el.dataset.t) el.innerHTML = el.dataset.raw; splitText(el); });
   renderAll();
   observe();
