@@ -30,9 +30,9 @@ Quand une date de `shows.json` est passée, elle bascule toute seule dans les sh
 Pense à ajouter `"flyer": "images/flyers/nom.jpg"` quand tu ajoutes une date.
 
 ## Shop
-La section Shop vend les plugins **DarkLoop** et **DarkPsyRoll** via Gumroad (paiement, TVA, téléchargement) : djjauks.gumroad.com/l/darkloop et djjauks.gumroad.com/l/darkpsyroll.
-- Lien d'achat et prix : `SITE.darkloop` / `SITE.darkpsyroll` en haut du script de `index.html`.
-- Textes FR / EN : clés `dl_*` (DarkLoop) et `dp_*` (DarkPsyRoll) dans l'objet `T`. Captures : `images/darkloop.jpg`, `images/darkpsyroll.jpg`.
+La section Shop vend les plugins **DarkLoop**, **DarkPsyRoll** et **DarkPhone Monitor** via Gumroad (paiement, TVA, téléchargement) : djjauks.gumroad.com/l/darkloop, djjauks.gumroad.com/l/darkpsyroll et djjauks.gumroad.com/l/darkphone.
+- Lien d'achat et prix : `SITE.darkloop` / `SITE.darkpsyroll` / `SITE.darkphone` en haut du script de `index.html`.
+- Textes FR / EN : clés `dl_*` (DarkLoop), `dp_*` (DarkPsyRoll) et `dm_*` (DarkPhone Monitor) dans l'objet `T`. Captures : `images/darkloop.jpg`, `images/darkpsyroll.jpg`, `images/darkphone.jpg`.
 
 ## Liens Instagram
 Labels et artistes « supports » ouvrent leur Instagram (`SITE.labels` / `SITE.supports` dans `index.html`, 3e valeur).
