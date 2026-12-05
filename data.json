@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T21:44:37+00:00",
+ "updated": "2026-12-05T00:59:31+00:00",
  "stats": {
-  "followers": 12264,
+  "followers": 12269,
   "sources": {
-   "soundcloud": 5825,
+   "soundcloud": 5830,
    "youtube": 271,
    "deezer": 82,
    "autres": 6086
@@ -118,15 +118,6 @@
  ],
  "shows": [
   {
-   "date": "2026-12-04",
-   "time": "23:00",
-   "name": "Frixion X Gønexyøn : So Juice, Vido, Jauks, Peekzt",
-   "city": "Villeurbanne",
-   "country": "FR",
-   "url": "https://shotgun.live/fr/events/frixionroom45-6",
-   "flyer": "images/flyers/frixionroom45-6.jpg"
-  },
-  {
    "date": "2026-12-11",
    "time": "22:00",
    "name": "Wake Up X Cage",
@@ -146,6 +137,13 @@
   }
  ],
  "past_shows": [
+  {
+   "date": "2026-12-04",
+   "name": "Frixion X Gønexyøn : So Juice, Vido, Jauks, Peekzt",
+   "venue": "Villeurbanne",
+   "flyer": "images/flyers/frixionroom45-6.jpg",
+   "url": "https://shotgun.live/fr/events/frixionroom45-6"
+  },
   {
    "date": "2026-11-05",
    "name": "Techno Tank : Jauks & Mounem",
