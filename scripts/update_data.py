@@ -123,6 +123,12 @@ def parse_count(s):
     return int(float(s.rstrip("KM")) * mult)
 
 
+def spotify_listeners():
+    # page publique de l'artiste : "Artist · 5.5K monthly listeners." (aucune clé nécessaire)
+    page = get(f"https://open.spotify.com/artist/{CONFIG['spotify_artist_id']}", {"Accept-Language": "en"})
+    return parse_count(re.search(r'([\d.,]+[KM]?) monthly listeners', page).group(1))
+
+
 def youtube_subs():
     key, cid = os.environ.get("YOUTUBE_API_KEY"), CONFIG["youtube_channel_id"]
     if key:
@@ -230,6 +236,7 @@ def main():
     sources = {k: v for k, v in sources.items() if isinstance(v, int)}
 
     ss = safe("songstats", songstats, None)
+    listeners = safe("spotify listeners", spotify_listeners, (old.get("stats") or {}).get("listeners"))
     upcoming, past = safe("shows", load_shows, ([], []))
     data = {
         "updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
@@ -240,6 +247,7 @@ def main():
             "streams": compact(ss["streams"]) if ss and ss["streams"] else CONFIG["manual_stats"]["streams"],
             "countries": CONFIG["manual_stats"]["countries"],
             "supports": CONFIG["manual_stats"]["supports"],
+            "listeners": listeners,
             "releases": len(releases),
         },
         "releases": releases,

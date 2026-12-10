@@ -12,6 +12,7 @@ Netlify redéploie alors le site automatiquement.
 | Followers SoundCloud, YouTube, Deezer | profils publics / API | optionnel : `YOUTUBE_API_KEY` (plus fiable) |
 | Followers Instagram, TikTok, Facebook | **à la main** dans `scripts/config.json` (`manual_followers`) | — |
 | **Followers + streams toutes plateformes** | **API Songstats** (remplace les chiffres ci-dessus) | `SONGSTATS_API_KEY` |
+| Auditeurs mensuels Spotify | page publique Spotify de l'artiste | non |
 | Pays, supports | à la main dans `scripts/config.json` (`manual_stats`) | — |
 | Dates à venir | `shows.json` (les dates passées disparaissent seules) | — |
 
@@ -28,11 +29,6 @@ Sans clé, le site affiche les followers suivis automatiquement + `manual_stats`
 `past_shows.json` contient les 35 soirées récupérées sur ta page Shotgun (flyers dans `images/flyers/`).
 Quand une date de `shows.json` est passée, elle bascule toute seule dans les shows passés avec son flyer.
 Pense à ajouter `"flyer": "images/flyers/nom.jpg"` quand tu ajoutes une date.
-
-## Shop
-La section Shop vend les plugins **DarkLoop**, **DarkPsyRoll** et **DarkPhone Monitor** via Gumroad (paiement, TVA, téléchargement) : djjauks.gumroad.com/l/darkloop, djjauks.gumroad.com/l/darkpsyroll et djjauks.gumroad.com/l/darkphone.
-- Lien d'achat et prix : `SITE.darkloop` / `SITE.darkpsyroll` / `SITE.darkphone` en haut du script de `index.html`.
-- Textes FR / EN : clés `dl_*` (DarkLoop), `dp_*` (DarkPsyRoll) et `dm_*` (DarkPhone Monitor) dans l'objet `T`. Captures : `images/darkloop.jpg`, `images/darkpsyroll.jpg`, `images/darkphone.jpg`.
 
 ## Liens Instagram
 Labels et artistes « supports » ouvrent leur Instagram (`SITE.labels` / `SITE.supports` dans `index.html`, 3e valeur).
@@ -76,9 +72,8 @@ Pour en ajouter un : mets sa photo carrée dans `images/supports/nom.jpg` et ajo
 Seules les sorties depuis le 1er janvier 2025 apparaissent (`releases_since` dans `scripts/config.json`).
 La plus récente est mise en avant avec un lecteur Spotify.
 
-## Vendre un plugin
-Crée le produit sur Lemon Squeezy (ou Gumroad), puis dans `index.html` > `SITE.plugins` :
-`status: "available"`, `price: "29 €"`, `buyUrl: "<lien de paiement>"`.
+## Shop / merch
+L'onglet Shop affiche « Coming soon » en attendant le merch. Quand le merch est prêt, demande à Claude d'ajouter les produits.
 
 ## Tester en local
 ```

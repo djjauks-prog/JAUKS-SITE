@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JAUKS — DJ & Producer | Dark Soul in Hard Beats</title>
-<meta name="description" content="JAUKS, DJ & producer hard techno from Lyon, France. Dark Soul in Hard Beats. Releases, remixes, shows, booking via Wake Up Agency and shop.">
+<meta name="description" content="JAUKS, DJ & producer hard techno from Lyon, France. Dark Soul in Hard Beats. Releases, remixes, shows, booking via Wake Up Agency and merch.">
 <meta property="og:title" content="JAUKS — Dark Soul in Hard Beats">
 <meta property="og:description" content="Hard techno DJ & producer from Lyon. Booking: Wake Up Agency.">
 <meta property="og:image" content="https://jauks.fr/images/hero.jpg">
@@ -57,7 +57,8 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--txt);font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+html{background:var(--bg)}
+body{background:transparent;color:var(--txt);font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
 button{font:inherit;color:inherit}
@@ -79,6 +80,11 @@ section{padding:130px 0;position:relative}
 .film i{position:absolute;top:0;bottom:0;width:1px;background:rgba(255,255,255,.08);opacity:0;animation:scratch 7s linear infinite}
 .film i:nth-child(2){animation-duration:11s;animation-delay:3s}
 @keyframes scratch{0%{left:22%;opacity:0}3%{opacity:.9}6%{left:24%;opacity:0}50%{left:71%;opacity:0}52%{opacity:.7}55%{left:70%;opacity:0}100%{opacity:0}}
+.fluid{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity 2s}
+.fluid.on{opacity:1}
+/* cartes en verre fumé : le fond animé transparaît */
+html .shop-box,html .req,html .sup,html .stats{background:rgba(16,19,23,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.stats>div[hidden]{display:none}
 .dust{pointer-events:none;position:fixed;inset:0;z-index:88;width:100%;height:100%}
 .leak{position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:screen;opacity:.35;background:radial-gradient(40% 60% at 85% 20%,rgba(255,170,120,.35),transparent 70%),radial-gradient(35% 50% at 10% 80%,rgba(95,208,228,.3),transparent 70%);animation:leak 14s ease-in-out infinite alternate}
 @keyframes leak{to{opacity:.12;transform:translateX(-4%)}}
@@ -188,7 +194,7 @@ section{padding:130px 0;position:relative}
 .bio p{font-size:16.5px;color:#bfc8ce;margin:16px 0}
 .bio p strong{color:var(--txt)}
 .bio .quote{color:var(--acc)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin-top:100px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .stats>div{padding:42px 24px;border-right:1px solid var(--line);transition:background .3s;position:relative}
 .stats>div:last-child{border-right:0}
 @media (hover:hover){.stats>div:hover{background:rgba(189,243,251,.04)}}
@@ -200,7 +206,7 @@ section{padding:130px 0;position:relative}
 .stats-src{margin-top:14px;font:400 11px var(--mono);color:var(--mute);letter-spacing:.06em}
 
 /* ---------- Music ---------- */
-#music{background:var(--bg2)}
+#music{background:rgba(11,13,16,.5)}
 .featured{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;margin-bottom:120px}
 .vinyl-wrap{position:relative;aspect-ratio:1;width:68%;max-width:480px}
 .vinyl-wrap .sleeve{position:absolute;inset:0;border-radius:4px;background:#111 center/cover;box-shadow:0 30px 60px rgba(0,0,0,.6);z-index:2}
@@ -320,7 +326,7 @@ section{padding:130px 0;position:relative}
 .gallery .wide{grid-column:span 2}
 
 /* ---------- Supports ---------- */
-#supports{padding:120px 0;overflow:hidden;background:var(--bg2)}
+#supports{padding:120px 0;overflow:hidden;background:rgba(11,13,16,.5)}
 .sup-row{display:flex;gap:26px;width:max-content;animation:sup 55s linear infinite;padding:12px 0}
 .sup-row.rev{animation-direction:reverse;animation-duration:65s}
 @media (hover:hover){.sup-rows:hover .sup-row{animation-play-state:paused}}
@@ -332,17 +338,6 @@ section{padding:130px 0;position:relative}
 @media (hover:hover){.sup:hover img{filter:none;transform:rotate(-8deg) scale(1.08)}}
 
 /* ---------- Shop ---------- */
-.plug{margin-top:56px;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,4vw,56px);align-items:center;border:1px solid var(--line);border-radius:22px;background:var(--card);padding:clamp(20px,3vw,36px)}
-.plug-shot{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55)}
-.plug-info h3{font-size:clamp(44px,5vw,72px);margin:22px 0 14px}
-.plug-info h3 em{font-style:normal;font-weight:300;color:var(--acc)}
-.plug-info h3.long{font-size:clamp(28px,3.6vw,56px)} /* longer names keep the same image size */
-.plug-info p{color:#c7cfd5;max-width:460px}
-.plug-info ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px;color:var(--mute);font:400 13px var(--mono)}
-.plug-info li::before{content:"— ";color:var(--acc)}
-.plug-buy{display:flex;align-items:center;gap:22px;margin:28px 0 12px;flex-wrap:wrap}
-.plug-price{font:900 clamp(34px,4vw,48px) var(--disp);color:var(--txt)}
-.plug-info small{color:var(--mute);font:400 11px var(--mono);letter-spacing:.06em}
 .shop-box{margin-top:56px;border:1px solid var(--line);background:var(--card);padding:clamp(32px,5vw,64px);max-width:1060px;position:relative;overflow:hidden}
 .shop-box::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(189,243,251,.06) 50%,transparent 70%);transform:translateX(-100%);animation:sheen 6s ease-in-out infinite}
 @keyframes sheen{60%,100%{transform:translateX(100%)}}
@@ -417,8 +412,9 @@ footer > .wrap > img{height:18px;width:auto}
   .burger{display:block}
   .socials-top a{width:30px;height:30px}
   .socials-top svg{width:14px;height:14px}
-  .bio-grid,.featured,.book-grid,.shop-grid,.played,.plug{grid-template-columns:1fr;gap:50px}
-  .stats{grid-template-columns:repeat(2,1fr)}
+  .bio-grid,.featured,.book-grid,.shop-grid,.played{grid-template-columns:1fr;gap:50px}
+  .stats{grid-auto-flow:row;grid-template-columns:repeat(2,1fr)}
+  .stats>div:nth-child(5){grid-column:1/-1;border-top:1px solid var(--line)}
   .stats>div:nth-child(2){border-right:0}
   .stats>div:nth-child(-n+2){border-bottom:1px solid var(--line)}
   .bio-img{aspect-ratio:4/5;max-height:78vh}
@@ -443,7 +439,7 @@ footer > .wrap > img{height:18px;width:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal,.split .c,.video{opacity:1;transform:none}
   .bio-img img{filter:none}
-  .film,.dust,.leak{display:none}
+  .film,.dust,.leak,.fluid{display:none}
   .loader{display:none}
 }
 </style>
@@ -456,12 +452,6 @@ footer > .wrap > img{height:18px;width:auto}
    ============================================================ */
 const SITE = {
   booking: { agency: "Wake Up Agency", email: "agency@wake-up-event.com" },
-  // Plugin DarkLoop : lien du produit Gumroad (onglet Share) et prix affiché
-  darkloop: { checkout: "https://djjauks.gumroad.com/l/darkloop", price: "5 €" },
-  // Plugin DarkPsyRoll : idem
-  darkpsyroll: { checkout: "https://djjauks.gumroad.com/l/darkpsyroll", price: "5 €" },
-  // Plugin DarkPhone Monitor : idem
-  darkphone: { checkout: "https://djjauks.gumroad.com/l/darkphone", price: "5 €" },
   shotgun: "https://shotgun.live/fr/artists/jauks-music",
   video: { youtubeId: "5wxrFyvhP_c", title: "JAUKS — Live set" },
   // [nom, logo, Instagram]
@@ -506,7 +496,7 @@ const SITE = {
    ============================================================ */
 const T = {
   fr: {
-    nav_bio:"Bio", nav_music:"Musique", nav_live:"Live", nav_shop:"Shop", nav_book:"Booking",
+    st_listeners:"Auditeurs mensuels Spotify", nav_bio:"Bio", nav_music:"Musique", nav_live:"Live", nav_shop:"Shop", nav_book:"Booking",
     hero_genres:"DJ & Producer — Hard Techno — Lyon, FR", listen:"▶ Écouter", next:"Prochaine date",
     bio_kicker:"L'artiste", bio_title:"La nostalgie,<br><em>à 160 BPM.</em>",
     bio_html:`<p>Producteur et DJ lyonnais, <strong>JAUKS</strong> s'est d'abord fait remarquer dans la scène bass house avant de prendre en 2024 un virage assumé vers une <strong>hard techno plus sombre, plus puissante et plus chargée d'émotion</strong>. Un style qu'il résume par sa signature : <strong class="quote">Dark Soul in Hard Beats</strong>.</p>
@@ -521,17 +511,8 @@ const T = {
     no_dates:"Aucune date annoncée pour le moment. Suis JAUKS sur Shotgun pour être prévenu.",
     past_title:"Shows <em>passés</em>", past_note:"Chaque soirée, son flyer.", show_more:"Voir plus de flyers", shared_title:"A partagé la scène avec", hl_title:"Shows marquants",
     sup_kicker:"Supported by", sup_title:"Ils jouent <em>mes tracks</em>", sup_text:"Des artistes majeurs de la scène hard techno ont joué les productions de JAUKS dans leurs sets.",
-    dl_pitch:"Bloque un bout de ta piste en boucle, calé sur le tempo, et accélère-la jusqu'à x16 avec un seul gros potard à automatiser. Le plugin que j'utilise pour mes montées.",
-    dl_feats:"<li>Boucle de 1/32 à 2 mesures, synchro au tempo</li><li>Accélération 0 → 100 % (x1 à x16), automatisable</li><li>Avec ou sans pitch</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
-    dp_pitch:"Le synthé de basse psy pour la hard techno. Tu poses une note, il roule : basse psy calée sur le tempo, sidechain dessiné à la souris et 23 presets prêts pour le club.",
-    dp_feats:"<li>3 motifs : 1/16 roll, gallop, offbeat, automatisables</li><li>6 sons + GRAIN, le grain râpeux des psy actuelles</li><li>Transient au choix ou importé, sidechain façon LFOTool</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
-    dp_note:"Paiement sécurisé · Téléchargement immédiat · FL Studio, Ableton, Logic, Cubase, Bitwig…",
-    dm_pitch:"Écoute ton master en direct sur ton téléphone pour vérifier ton mix sur un vrai petit haut-parleur. Scanne le QR code, c'est tout. Puis enregistre un extrait et transforme-le en story animée.",
-    dm_feats:"<li>QR code : écoute en direct, sans app, sur le même Wi-Fi</li><li>Waveform en direct, alerte quand ton master sature</li><li>Story 9:16 avec ta pochette, en 5 designs</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
-    dm_note:"Paiement sécurisé · Téléchargement immédiat · iPhone & Android · FL Studio, Ableton, Logic, Cubase…",
-    dl_buy:"Acheter", dl_note:"Paiement sécurisé · Téléchargement immédiat · Ableton, FL Studio, Logic, Cubase, Bitwig…",
-    shop_kicker:"Shop", shop_msg:"Le shop JAUKS arrive bientôt : merch et plugins. Reste connecté sur les réseaux pour le lancement.", soon_big:"À <em>venir</em>", shop_title:"Le <em>shop</em>", shop_text:"Merch officiel et plugins audio JAUKS arrivent bientôt ici.",
-    merch_t:"Merch", merch_p:"T-shirts, hoodies et accessoires Dark Soul in Hard Beats.", plug_t:"Plugins", plug_p:"Des outils créés par un DJ, pour les producteurs. Tourne les potards ↕", soon:"À venir",
+    shop_kicker:"Shop", shop_msg:"Le merch officiel JAUKS arrive bientôt ici : t-shirts, hoodies et accessoires Dark Soul in Hard Beats. Reste connecté sur les réseaux pour le lancement.", soon_big:"À <em>venir</em>", shop_title:"Le <em>shop</em>", shop_text:"Le merch officiel JAUKS arrive bientôt ici.",
+    merch_t:"Merch", merch_p:"T-shirts, hoodies et accessoires Dark Soul in Hard Beats.", soon:"Coming soon",
     notify_ph:"Ton email pour être prévenu", notify_btn:"Me prévenir", notify_ok:"C'est noté, tu seras prévenu à l'ouverture du shop !", notify_err:"L'inscription a échoué, réessaie plus tard.",
     book_kicker:"Clubs · Festivals · Events", book_text:"Pour toute demande de date, contacte mon agence de booking Wake Up.", book_btn:"Booker via Wake Up ↗", agency:"Agence de booking",
     req_title:"Rider & <em>Presskit</em>", req_text:"Le rider technique et le presskit sont envoyés sur demande aux organisateurs et à la presse. Remplis ce formulaire et tu les recevras par email.",
@@ -540,7 +521,7 @@ const T = {
     rights:"Tous droits réservés", locale:"fr-FR", c_play:"Play", c_open:"Ouvrir", c_drag:"Glisse"
   },
   en: {
-    nav_bio:"About", nav_music:"Music", nav_live:"Live", nav_shop:"Shop", nav_book:"Booking",
+    st_listeners:"Spotify monthly listeners", nav_bio:"About", nav_music:"Music", nav_live:"Live", nav_shop:"Shop", nav_book:"Booking",
     hero_genres:"DJ & Producer — Hard Techno — Lyon, FR", listen:"▶ Listen now", next:"Next show",
     bio_kicker:"The artist", bio_title:"Nostalgia,<br><em>at 160 BPM.</em>",
     bio_html:`<p>Producer and DJ from Lyon, <strong>JAUKS</strong> first made a name for himself in the bass house scene before taking, in 2024, a bold turn toward a <strong>darker, more powerful and emotionally driven hard techno</strong>, a style he defines with his signature: <strong class="quote">Dark Soul in Hard Beats</strong>.</p>
@@ -555,17 +536,8 @@ const T = {
     no_dates:"No upcoming shows announced yet. Follow JAUKS on Shotgun to get notified.",
     past_title:"Past <em>shows</em>", past_note:"Every night, one flyer.", show_more:"Show more flyers", shared_title:"Shared the stage with", hl_title:"Key shows",
     sup_kicker:"Supported by", sup_title:"They play <em>my tracks</em>", sup_text:"Major names of the hard techno scene have played JAUKS's productions in their sets.",
-    dl_pitch:"Freeze a slice of your track into a tempo-synced loop and speed it up to x16 with one big automatable knob. The plugin I use for my build-ups.",
-    dl_feats:"<li>Loop from 1/32 to 2 bars, tempo-synced</li><li>Acceleration 0 → 100 % (x1 to x16), automatable</li><li>With or without pitch</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
-    dp_pitch:"The psy bass synth for hard techno. Hold one note and it rolls: a tempo-synced psy bassline, a sidechain curve you draw with the mouse and 23 club-ready presets.",
-    dp_feats:"<li>3 patterns: 1/16 roll, gallop, offbeat, automatable</li><li>6 sounds + GRAIN, the raspy grit of today's psy basses</li><li>Built-in or imported transients, LFOTool-style sidechain</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
-    dp_note:"Secure checkout · Instant download · FL Studio, Ableton, Logic, Cubase, Bitwig…",
-    dm_pitch:"Listen to your master live on your phone to check your mix on a real tiny speaker. Scan the QR code, that's it. Then record an excerpt and turn it into an animated story.",
-    dm_feats:"<li>QR code: live listening, no app, on the same Wi-Fi</li><li>Live waveform, warns you when your master clips</li><li>9:16 story with your cover art, in 5 designs</li><li>VST3 & AU · Mac (Intel / Apple Silicon) & Windows</li>",
-    dm_note:"Secure checkout · Instant download · iPhone & Android · FL Studio, Ableton, Logic, Cubase…",
-    dl_buy:"Buy now", dl_note:"Secure checkout · Instant download · Ableton, FL Studio, Logic, Cubase, Bitwig…",
-    shop_kicker:"Shop", shop_msg:"The JAUKS shop is on its way: merch and plugins. Stay tuned on socials for the launch.", soon_big:"Coming <em>soon</em>", shop_title:"The <em>shop</em>", shop_text:"Official JAUKS merch and audio plugins are coming soon.",
-    merch_t:"Merch", merch_p:"Dark Soul in Hard Beats tees, hoodies and accessories.", plug_t:"Plugins", plug_p:"Tools made by a DJ, for producers. Turn the knobs ↕", soon:"Coming soon",
+    shop_kicker:"Shop", shop_msg:"Official JAUKS merch is landing here soon: Dark Soul in Hard Beats tees, hoodies and accessories. Stay tuned on socials for the launch.", soon_big:"Coming <em>soon</em>", shop_title:"The <em>shop</em>", shop_text:"Official JAUKS merch is coming soon.",
+    merch_t:"Merch", merch_p:"Dark Soul in Hard Beats tees, hoodies and accessories.", soon:"Coming soon",
     notify_ph:"Your email to get notified", notify_btn:"Notify me", notify_ok:"Got it, you'll be notified when the shop opens!", notify_err:"Sign-up failed, please try again later.",
     book_kicker:"Clubs · Festivals · Events", book_text:"For any booking request, please contact my agency, Wake Up.", book_btn:"Book via Wake Up ↗", agency:"Booking agency",
     req_title:"Rider & <em>Press kit</em>", req_text:"The tech rider and press kit are sent on request to promoters and press. Fill in this form and you'll receive them by email.",
@@ -579,6 +551,7 @@ const T = {
 <div class="loader" id="loader" aria-hidden="true"><div><div class="rw" id="rwLbl">◀◀ REWIND</div><div class="bpm"><span id="bpm">2026</span></div><div class="bar"><i id="bpmBar"></i></div></div></div>
 <div class="grain" aria-hidden="true"></div>
 <div class="film" aria-hidden="true"><i></i><i></i></div>
+<canvas class="fluid" id="fluid" aria-hidden="true"></canvas>
 <canvas class="dust" id="dust" aria-hidden="true"></canvas>
 <div class="progress" id="progress"></div>
 <div class="cursor" id="cursor"><span id="cursorLbl"></span></div>
@@ -634,6 +607,7 @@ const T = {
       <div><span class="live" id="liveFollowers"><i class="live-dot"></i><span data-t="live_lbl"></span></span><b class="count" id="stFollowers">12K+</b><span data-t="st_followers"></span></div>
       <div><b class="count" id="stCountries">120+</b><span data-t="st_countries"></span></div>
       <div><b class="count" id="stSupports">5000+</b><span data-t="st_supports"></span></div>
+      <div id="stListenersBox" hidden><span class="live"><i class="live-dot"></i><span data-t="live_lbl"></span></span><b class="count" id="stListeners"></b><span data-t="st_listeners"></span></div>
     </div>
     <p class="stats-src" id="statsSrc"></p>
   </div>
@@ -718,48 +692,10 @@ const T = {
   <div class="wrap">
     <span class="kicker">JAUKS Store</span>
     <h2 class="split">Shop</h2>
-    <article class="plug reveal">
-      <img class="plug-shot" src="images/darkloop.jpg" width="1520" height="880" loading="lazy" alt="DarkLoop plugin interface">
-      <div class="plug-info">
-        <span class="soon-tag">Plugin · VST3 / AU</span>
-        <h3>Dark<em>loop</em></h3>
-        <p data-t="dl_pitch"></p>
-        <ul data-t="dl_feats"></ul>
-        <div class="plug-buy">
-          <b class="plug-price" id="dlPrice"></b>
-          <a class="btn acc mag" id="dlBuy" href="https://djjauks.gumroad.com/l/darkloop" data-gumroad-overlay-checkout="true" data-t="dl_buy"></a>
-        </div>
-        <small data-t="dl_note"></small>
-      </div>
-    </article>
-    <article class="plug reveal">
-      <img class="plug-shot" src="images/darkpsyroll.jpg" width="1520" height="989" loading="lazy" alt="DarkPsyRoll plugin interface">
-      <div class="plug-info">
-        <span class="soon-tag">Plugin · VST3 / AU</span>
-        <h3 class="long">Dark<em>psyroll</em></h3>
-        <p data-t="dp_pitch"></p>
-        <ul data-t="dp_feats"></ul>
-        <div class="plug-buy">
-          <b class="plug-price" id="dpPrice"></b>
-          <a class="btn acc mag" id="dpBuy" href="https://djjauks.gumroad.com/l/darkpsyroll" data-gumroad-overlay-checkout="true" data-t="dl_buy"></a>
-        </div>
-        <small data-t="dp_note"></small>
-      </div>
-    </article>
-    <article class="plug reveal">
-      <img class="plug-shot" src="images/darkphone.jpg" width="1520" height="989" loading="lazy" alt="DarkPhone Monitor plugin and phone story">
-      <div class="plug-info">
-        <span class="soon-tag">Plugin · VST3 / AU</span>
-        <h3 class="long">Dark<em>phone</em></h3>
-        <p data-t="dm_pitch"></p>
-        <ul data-t="dm_feats"></ul>
-        <div class="plug-buy">
-          <b class="plug-price" id="dmPrice"></b>
-          <a class="btn acc mag" id="dmBuy" href="https://djjauks.gumroad.com/l/darkphone" data-gumroad-overlay-checkout="true" data-t="dl_buy"></a>
-        </div>
-        <small data-t="dm_note"></small>
-      </div>
-    </article>
+    <div class="shop-box reveal">
+      <span class="soon-tag" data-t="soon"></span>
+      <p data-t="shop_msg"></p>
+    </div>
   </div>
 </section>
 
@@ -870,12 +806,6 @@ function setLang(l) {
   $('#fLang').value = l;
   $$('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
   $$('[data-t]').forEach(el => el.innerHTML = t(el.dataset.t));
-  document.getElementById('dlBuy').href = SITE.darkloop.checkout;
-  document.getElementById('dlPrice').textContent = SITE.darkloop.price;
-  document.getElementById('dpBuy').href = SITE.darkpsyroll.checkout;
-  document.getElementById('dpPrice').textContent = SITE.darkpsyroll.price;
-  document.getElementById('dmBuy').href = SITE.darkphone.checkout;
-  document.getElementById('dmPrice').textContent = SITE.darkphone.price;
   $$('h2.split').forEach(el => { el.dataset.raw ??= el.innerHTML; if (!el.dataset.t) el.innerHTML = el.dataset.raw; splitText(el); });
   renderAll();
   observe();
@@ -883,7 +813,7 @@ function setLang(l) {
 
 /* ---------- Helpers ---------- */
 const fmtDate = (iso, o) => new Date(iso + 'T12:00:00').toLocaleDateString(t('locale'), o);
-const compact = n => n >= 1e6 ? (Math.floor(n/1e5)/10) + 'M+' : n >= 1e3 ? Math.floor(n/1e3) + 'K+' : n + '+';
+const compact = n => n >= 1e6 ? (Math.floor(n/1e5)/10) + 'M+' : n >= 1e4 ? Math.floor(n/1e3) + 'K+' : n >= 1e3 ? (Math.floor(n/100)/10) + 'K+' : n + '+';
 const isNew = iso => (Date.now() - new Date(iso)) / 864e5 < 45;
 const spotifyEmbed = url => { const m = /open\.spotify\.com\/(album|track)\/([A-Za-z0-9]+)/.exec(url || ''); return m ? `https://open.spotify.com/embed/${m[1]}/${m[2]}?theme=0` : null; };
 const years = list => [...new Set(list.map(x => x.date.slice(0, 4)))].sort().reverse();
@@ -911,6 +841,7 @@ function renderAll() {
   if (s.streams) $('#stStreams').textContent = s.streams;
   if (s.countries) $('#stCountries').textContent = s.countries;
   if (s.supports) $('#stSupports').textContent = s.supports;
+  if (s.listeners) { $('#stListeners').textContent = compact(s.listeners); $('#stListenersBox').hidden = false; }
   $('#liveStreams').hidden = !s.songstats;
   const upd = DATA.updated ? new Date(DATA.updated).toLocaleString(t('locale'), { dateStyle: 'medium', timeStyle: 'short' }) : '';
   $('#statsSrc').textContent = `${s.songstats ? t('src_ss') : t('src_auto')} · ${upd}`;
@@ -1081,6 +1012,58 @@ $('#reqForm').addEventListener('submit', async e => {
 });
 
 
+/* ---------- Fond : soie bleue en mouvement ---------- */
+if (!RM) (() => {
+  const cv = $('#fluid'), gl = cv.getContext('webgl', { antialias: false, alpha: false });
+  if (!gl) return;
+  const sh = (type, src) => { const o = gl.createShader(type); gl.shaderSource(o, src); gl.compileShader(o); return o; };
+  const pr = gl.createProgram();
+  gl.attachShader(pr, sh(gl.VERTEX_SHADER, 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'));
+  gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, `precision mediump float;
+uniform vec2 R,M;uniform float T,S;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+  return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*n(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}
+void main(){
+  vec2 uv=gl_FragCoord.xy/R,p=(gl_FragCoord.xy-.5*R)/R.y*1.6;
+  p+=(M-.5)*.35; p.y+=S*.9; float t=T*.045;
+  vec2 q=vec2(fb(p+t),fb(p+vec2(5.2,1.3)-t));
+  vec2 r=vec2(fb(p+3.5*q+vec2(1.7,9.2)+t*1.4),fb(p+3.5*q+vec2(8.3,2.8)-t));
+  float f=fb(p+3.*r);
+  float silk=pow(abs(sin((f+r.x)*7.)),10.);
+  vec3 c=mix(vec3(.012,.02,.035),vec3(.03,.11,.2),f*f*1.6);
+  c=mix(c,vec3(.09,.36,.5),clamp(length(q)*r.y*.9,0.,1.)*.55);
+  c+=vec3(.25,.75,.9)*silk*.28*f;
+  c*=.45+.55*smoothstep(1.25,.2,length(uv-.5));
+  gl_FragColor=vec4(c,1.);
+}`));
+  gl.linkProgram(pr);
+  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return;
+  gl.useProgram(pr);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,3,-1,-1,3]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  const U = n => gl.getUniformLocation(pr, n), uR = U('R'), uM = U('M'), uT = U('T'), uS = U('S');
+  // rendu en basse résolution puis étiré : flou naturel et peu coûteux
+  const size = () => { cv.width = Math.ceil(innerWidth / 4); cv.height = Math.ceil(innerHeight / 4); gl.viewport(0, 0, cv.width, cv.height); };
+  size(); addEventListener('resize', size);
+  let mx = .5, my = .5, tx = .5, ty = .5, sc = 0;
+  addEventListener('pointermove', e => { tx = e.clientX / innerWidth; ty = 1 - e.clientY / innerHeight; });
+  const t0 = performance.now();
+  (function loop() {
+    if (!document.hidden) {
+      mx += (tx - mx) * .03; my += (ty - my) * .03;
+      sc += (scrollY / innerHeight * .25 - sc) * .05;
+      gl.uniform2f(uR, cv.width, cv.height); gl.uniform2f(uM, mx, my);
+      gl.uniform1f(uT, (performance.now() - t0) / 1000); gl.uniform1f(uS, sc);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+    }
+    requestAnimationFrame(loop);
+  })();
+  cv.classList.add('on');
+})();
+
 /* ---------- Esprit du passé ---------- */
 // Poussière qui flotte dans la lumière
 if (!RM) {
@@ -1128,6 +1111,5 @@ function runLoader() {
   $$('.count').forEach(el => countIO.observe(el));
 })();
 </script>
-<script src="https://gumroad.com/js/gumroad.js" defer></script>
 </body>
 </html>
