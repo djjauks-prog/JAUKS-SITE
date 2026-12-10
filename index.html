@@ -1104,7 +1104,9 @@ function runLoader() {
 (async () => {
   const [lang, data] = await Promise.all([
     detectLang(),
-    fetch('data.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null),
+    // données lues sur GitHub (mises à jour toutes les 3 h sans redéployer Netlify), sinon copie locale
+    fetch('https://raw.githubusercontent.com/djjauks-prog/JAUKS-SITE/main/data.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject())
+      .catch(() => fetch('data.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null)).catch(() => null),
     runLoader()
   ]);
   DATA = data;
