@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JAUKS — DJ & Producer | Dark Soul in Hard Beats</title>
+<title>JAUKS | DJ & Producer, Dark Soul in Hard Beats</title>
 <meta name="description" content="JAUKS, DJ & producer hard techno from Lyon, France. Dark Soul in Hard Beats. Releases, remixes, shows, booking via Wake Up Agency and merch.">
-<meta property="og:title" content="JAUKS — Dark Soul in Hard Beats">
+<meta property="og:title" content="JAUKS | Dark Soul in Hard Beats">
 <meta property="og:description" content="Hard techno DJ & producer from Lyon. Booking: Wake Up Agency.">
 <meta property="og:image" content="https://jauks.fr/images/hero.jpg">
 <meta property="og:url" content="https://jauks.fr/">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="JAUKS">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="JAUKS — Dark Soul in Hard Beats">
+<meta name="twitter:title" content="JAUKS | Dark Soul in Hard Beats">
 <meta name="twitter:image" content="https://jauks.fr/images/hero.jpg">
 <link rel="alternate" hreflang="fr" href="https://jauks.fr/">
 <link rel="alternate" hreflang="en" href="https://jauks.fr/">
@@ -45,7 +45,6 @@
 }
 </script>
 <link rel="icon" href="images/logo.svg">
-<link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;900&family=Instrument+Serif:ital@1&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -102,7 +101,7 @@ html .shop-box,html .req,html .sup,html .stats{background:rgba(16,19,23,.55);-we
 .loader .bar{width:220px;height:2px;background:var(--line);margin:24px auto 0;overflow:hidden}
 .loader .bar i{display:block;height:100%;background:var(--acc);width:0}
 .cursor,.cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:150;border-radius:50%;display:none}
-@media (pointer:fine){ .cursor,.cursor-dot{display:block} body.has-cursor, body.has-cursor a, body.has-cursor button{cursor:none} }
+@media (pointer:fine){ .cursor,.cursor-dot{display:block} body.has-cursor{cursor:none} }
 .cursor{width:36px;height:36px;margin:-18px 0 0 -18px;border:1.5px solid var(--acc);transition:width .25s,height .25s,margin .25s,background .25s;display:grid;place-items:center;mix-blend-mode:difference}
 .cursor span{font:700 10px var(--mono);letter-spacing:.1em;color:#000;opacity:0;transition:.2s;text-transform:uppercase}
 .cursor.big{width:84px;height:84px;margin:-42px 0 0 -42px;background:var(--acc);mix-blend-mode:normal}
@@ -143,7 +142,7 @@ html .shop-box,html .req,html .sup,html .stats{background:rgba(16,19,23,.55);-we
 
 /* ---------- Hero ---------- */
 .hero{height:100svh;min-height:660px;position:relative;overflow:hidden;background:#05070c;display:flex;align-items:flex-end;padding:0 0 110px}
-.hero-bg{position:absolute;inset:90px 0 -10% 0;background:url("images/hero.jpg") 58% 0/cover;will-change:transform;animation:memory 1.2s cubic-bezier(.23,1,.32,1) both}
+.hero-bg{position:absolute;top:90px;left:0;width:100%;max-width:none;height:calc(110% - 90px);object-fit:cover;object-position:58% 0;will-change:transform;animation:memory 1.2s cubic-bezier(.23,1,.32,1) both}
 .hero-photo{position:absolute;right:6%;bottom:0;height:94%;width:auto;max-width:62%;object-fit:contain;object-position:bottom;z-index:0;animation:memory 1.2s cubic-bezier(.23,1,.32,1) both;
   -webkit-mask-image:radial-gradient(ellipse 50% 56% at 50% 48%,#000 30%,rgba(0,0,0,.6) 60%,transparent 100%);mask-image:radial-gradient(ellipse 50% 56% at 50% 48%,#000 30%,rgba(0,0,0,.6) 60%,transparent 100%)}
 .hero-photo{filter:brightness(.8) contrast(1.08)}
@@ -202,7 +201,7 @@ html .shop-box,html .req,html .sup,html .stats{background:rgba(16,19,23,.55);-we
 @media (hover:hover){.stats>div:hover{background:rgba(189,243,251,.04)}}
 .stats b{display:block;font:900 clamp(32px,4.2vw,62px) var(--disp);color:var(--txt);line-height:1}
 .stats>div>span:last-child{font:400 11px var(--mono);color:var(--mute);text-transform:uppercase;letter-spacing:.18em;display:block;margin-top:14px}
-.stats .live{position:absolute;top:16px;right:16px;display:flex;align-items:center;gap:6px;font:700 9px var(--mono);letter-spacing:.16em;color:var(--acc2);text-transform:uppercase}
+.stats .live{position:absolute;top:16px;right:16px;display:flex;align-items:center;gap:6px;font:700 10.5px var(--mono);letter-spacing:.16em;color:var(--acc2);text-transform:uppercase}
 .stats .live[hidden]{display:none}
 .stats .live .live-dot{width:6px;height:6px}
 .stats-src{margin-top:14px;font:400 11px var(--mono);color:var(--mute);letter-spacing:.06em}
@@ -237,8 +236,8 @@ html .shop-box,html .req,html .sup,html .stats{background:rgba(16,19,23,.55);-we
 .rel .art .dk{position:absolute;inset:5%;border-radius:50%;background:radial-gradient(circle,var(--acc) 0 15%,#0a0a0a 15.5% 17%,transparent 17.5%),repeating-radial-gradient(circle,#111 0 2px,#1c1c1c 2px 3px);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
 @media (hover:hover){.rel:hover .art .dk{transform:translateX(34%) rotate(180deg)}}
 @media (hover:hover){.rel:hover .art .sl{transform:translateX(-6%) rotate(-2deg)}}
-.tag{position:absolute;top:10px;left:10px;z-index:3;font:700 9.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:var(--acc);color:#000}
-.tag.r{left:auto;right:10px;background:#ff5500;color:#fff}
+.tag{position:absolute;top:10px;left:10px;z-index:3;font:700 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:var(--acc);color:#000}
+.tag.r{left:auto;right:10px;background:#ff5500;color:#000}
 .rel h3{font:700 15px 'Space Grotesk';text-transform:none;letter-spacing:0;line-height:1.3}
 .rel small{font:400 11px var(--mono);color:var(--mute);text-transform:uppercase;letter-spacing:.08em}
 .sub-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin:130px 0 34px}
@@ -296,6 +295,7 @@ html .shop-box,html .req,html .sup,html .stats{background:rgba(16,19,23,.55);-we
 .dates .n b{display:block;font-size:19px}
 .dates .n span{font:400 12px var(--mono);color:var(--mute);text-transform:uppercase;letter-spacing:.08em}
 .empty{color:var(--mute);padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.empty a{color:var(--acc);text-decoration:underline}
 .flyers{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));grid-auto-rows:118px;grid-auto-flow:dense;gap:10px}
 .flyer.big{grid-column:span 2;grid-row:span 2}
 .flyer.tall{grid-row:span 2}
@@ -308,7 +308,7 @@ html .shop-box,html .req,html .sup,html .stats{background:rgba(16,19,23,.55);-we
 .flyer .ov span{font:400 9px var(--mono);color:var(--acc);letter-spacing:.08em;text-transform:uppercase;margin-top:6px}
 @media (hover:hover){.flyer:hover img{transform:scale(1.05);filter:none;opacity:1}}
 @media (hover:hover){.flyer:hover .ov{opacity:1;transform:none}}
-.flyer .yr{position:absolute;top:6px;left:6px;font:700 8.5px var(--mono);background:rgba(0,0,0,.7);padding:4px 8px;border-radius:999px;letter-spacing:.08em}
+.flyer .yr{position:absolute;top:6px;left:6px;font:700 10.5px var(--mono);background:rgba(0,0,0,.7);padding:4px 8px;border-radius:999px;letter-spacing:.08em}
 .more-wrap{text-align:center;margin-top:34px}
 .played{margin-top:110px;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
 .played h4{font:700 11px var(--mono);letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:22px}
@@ -386,7 +386,7 @@ html .shop-box,html .req,html .sup,html .stats{background:rgba(16,19,23,.55);-we
 .req textarea{min-height:90px;resize:vertical}
 .choices{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
 .choices label{margin:0}
-.choices input{position:absolute;opacity:0;pointer-events:none}
+.choices input{position:absolute;opacity:0;pointer-events:none;width:auto}
 .choices span{display:inline-block;padding:10px 16px;border:1px solid var(--line);border-radius:999px;font:700 11px var(--mono);letter-spacing:.08em;color:var(--txt);cursor:pointer;transition:.2s}
 .choices input:checked+span{background:var(--acc);border-color:var(--acc);color:#05080a}
 .choices input:focus-visible+span{outline:2px solid var(--acc);outline-offset:2px}
@@ -415,7 +415,9 @@ footer > .wrap > img{height:18px;width:auto}
   .socials-top a{width:30px;height:30px}
   .socials-top svg{width:14px;height:14px}
   .bio-grid,.featured,.book-grid,.shop-grid,.played{grid-template-columns:1fr;gap:50px}
-  .stats{grid-auto-flow:row;grid-template-columns:repeat(2,1fr)}
+  .stats{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats>div{padding:32px 16px}
+  .stats b{font-size:28px}
   .stats>div:nth-child(5){grid-column:1/-1;border-top:1px solid var(--line)}
   .stats>div:nth-child(2){border-right:0}
   .stats>div:nth-child(-n+2){border-bottom:1px solid var(--line)}
@@ -426,7 +428,7 @@ footer > .wrap > img{height:18px;width:auto}
   .dates li .btn{justify-self:start}
   .dates .d{font-size:34px}
   .eq{display:none}
-  .hero-bg{background-position:47% 0}
+  .hero-bg{object-position:47% 0}
   .hero::after{background:linear-gradient(0deg,var(--bg) 8%,rgba(6,7,8,.55) 40%,transparent 70%)}
   .vinyl-wrap{width:72%}
   .vinyl-wrap.in .disc{transform:translateX(22%)}
@@ -437,6 +439,27 @@ footer > .wrap > img{height:18px;width:auto}
   .flyers{grid-template-columns:repeat(3,1fr);grid-auto-rows:100px}
   .shop-card{min-height:380px}
 }
+/* antislop : le curseur custom reste, mais le pointeur natif revient sur tout ce qui se clique (R-39) */
+a[href],button:not(:disabled),summary,label[for],[data-cursor]{cursor:pointer}
+button:disabled{cursor:not-allowed}
+html.paused *,html.paused *::before,html.paused *::after{animation-play-state:paused!important}
+.motion-btn{background:none;border:1px solid var(--line);border-radius:999px;color:var(--mute);min-width:34px;height:30px;margin-left:6px;font:700 10px var(--mono);display:grid;place-items:center}
+.motion-btn[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#05080a}
+.vid-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:none;color:inherit;font:inherit;text-align:left;z-index:2}
+.vid-play:focus-visible{outline:3px solid var(--acc);outline-offset:-6px}
+.socials-top{flex-wrap:wrap;justify-content:center}
+/* cibles tactiles d'au moins 44 px (R-03) */
+@media (pointer:coarse),(max-width:1000px){
+  .lang button,.motion-btn,.burger{min-width:44px;min-height:44px}
+  .lang,.motion-btn{margin-left:2px}
+  .socials-top a{width:44px;height:44px}
+  .socials-top svg{width:18px;height:18px}
+  .filters button,.btn,.next-show{min-height:44px}
+  .agency a{display:inline-block;padding:12px 0}
+  .pill-nav .logo{display:inline-block;padding:14px 0}
+}
+/* sur téléphone, 10 icônes de 44 px ne tiennent pas sous la nav : elles restent dans le pied de page */
+@media (max-width:1000px){ .top .socials-top{display:none} }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal,.split .c,.video{opacity:1;transform:none}
@@ -455,13 +478,13 @@ footer > .wrap > img{height:18px;width:auto}
 const SITE = {
   booking: { agency: "Wake Up Agency", email: "agency@wake-up-event.com" },
   shotgun: "https://shotgun.live/fr/artists/jauks-music",
-  video: { youtubeId: "5wxrFyvhP_c", title: "JAUKS — Live set" },
+  video: { youtubeId: "5wxrFyvhP_c", title: "JAUKS live set" },
   // [nom, logo, Instagram]
   labels: [["No Mercy Records","no-mercy","nomercy.records"],["Organïk Label","organik","organik.label"],["Revised Records","revised","revisedrecords"],["Whalien Records","whalien","whalien.records"],["Speed Limit","speed-limit","speed.limit.records"]],
   // Shows marquants : [nom, ville, image affichée au survol ("" = aucune)]
   highlights: [
     ["Impact Techno Secret Rave","Le Mans",""],
-    ["Reborn — Uphoria & Emma Ollivary","Montpellier","images/flyers/reborn-uphoria-skeptx-jauks-dahlia-haze-dj-contest.jpg"],
+    ["Reborn: Uphoria & Emma Ollivary","Montpellier","images/flyers/reborn-uphoria-skeptx-jauks-dahlia-haze-dj-contest.jpg"],
     ["Le Petit Salon","Lyon","images/flyers/this-is-rave-bab-jauks-and-more.jpg"],
     ["Studio Saglio","Strasbourg","images/flyers/the-cage-w-rdo-mondello-kruella-jauks.jpg"],
     ["Warehouse Nantes","Nantes",""],
@@ -499,14 +522,14 @@ const SITE = {
 const T = {
   fr: {
     st_listeners:"Auditeurs mensuels Spotify", nav_bio:"Bio", nav_music:"Musique", nav_live:"Live", nav_shop:"Shop", nav_book:"Booking",
-    hero_genres:"DJ & Producer — Hard Techno — Lyon, FR", listen:"▶ Écouter", next:"Prochaine date",
+    hero_genres:"DJ & Producer · Hard Techno · Lyon, FR", listen:"▶ Écouter", next:"Prochaine date",
     bio_kicker:"L'artiste", bio_title:"La nostalgie,<br><em>à 160 BPM.</em>",
     bio_html:`<p>Producteur et DJ lyonnais, <strong>JAUKS</strong> s'est d'abord fait remarquer dans la scène bass house avant de prendre en 2024 un virage assumé vers une <strong>hard techno plus sombre, plus puissante et plus chargée d'émotion</strong>. Un style qu'il résume par sa signature : <strong class="quote">Dark Soul in Hard Beats</strong>.</p>
       <p>Depuis six ans, il construit son univers en mélangeant basslines lourdes et directes avec des mélodies profondément sensibles, nourries par son parcours bass music et les influences pop-rock de sa jeunesse (Keane, U2, Coldplay). Le résultat : un son brut mais fragile, intense mais cinématographique, où chaque morceau porte une touche de nostalgie.</p>
       <p>Sur scène, <strong>aucun set de JAUKS ne se ressemble</strong>. Chacun est pensé comme un voyage : une première lueur hypnotique, la tension qui monte, les kicks qui frappent… puis, au cœur du chaos, une mélodie surgit et ramène un souvenir qu'on croyait oublié. Entre rage et mélancolie, il fait danser la foule tout en lui serrant le cœur, pour qu'au lever du jour il reste bien plus qu'une soirée : <strong class="quote">une émotion, une image, une nostalgie qu'on emporte avec soi</strong>.</p>`,
-    st_streams:"Streams", st_countries:"Pays atteints", st_followers:"Followers", st_supports:"Supports d'artistes", live_lbl:"Live", src_ss:"Données Songstats, toutes plateformes — mise à jour", src_auto:"Mise à jour automatique",
+    st_streams:"Streams", st_countries:"Pays atteints", st_followers:"Followers", st_supports:"Supports d'artistes", live_lbl:"Live", src_ss:"Données Songstats, toutes plateformes · mise à jour", src_auto:"Followers SoundCloud, YouTube et Deezer mis à jour automatiquement, autres chiffres du presskit mis à jour à la main", src_off:"Chiffres du presskit", load_err:"Les sorties n'ont pas pu se charger. Écoute JAUKS sur", load_err_dates:"Les dates n'ont pas pu se charger. Toutes les dates sont sur", vid_play:"Lire la vidéo", motion:"Mettre en pause les animations",
     music_kicker:"Musique", latest:"Dernière sortie", listen_now:"Écouter ↗", all:"Tout", disco:"Disco<em>graphie</em>",
-    remix_title:"Remixes <em>& edits</em>", remix_note:"Exclusivités SoundCloud — souvent en téléchargement gratuit", sc_btn:"Listen on SoundCloud ↗", free:"Free DL", new_tag:"Nouveau",
+    remix_title:"Remixes <em>& edits</em>", remix_note:"Exclusivités SoundCloud, souvent en téléchargement gratuit", sc_btn:"Listen on SoundCloud ↗", free:"Free DL", new_tag:"Nouveau",
     labels_k:"Signé sur",
     vid_kicker:"Behind the decks", vid_title:"Live <em>set</em>",
     live_kicker:"On stage", live_title:"Prochaines <em>dates</em>", tickets:"Billets ↗", shotgun_btn:"Shotgun ↗",
@@ -524,14 +547,14 @@ const T = {
   },
   en: {
     st_listeners:"Spotify monthly listeners", nav_bio:"About", nav_music:"Music", nav_live:"Live", nav_shop:"Shop", nav_book:"Booking",
-    hero_genres:"DJ & Producer — Hard Techno — Lyon, FR", listen:"▶ Listen now", next:"Next show",
+    hero_genres:"DJ & Producer · Hard Techno · Lyon, FR", listen:"▶ Listen now", next:"Next show",
     bio_kicker:"The artist", bio_title:"Nostalgia,<br><em>at 160 BPM.</em>",
     bio_html:`<p>Producer and DJ from Lyon, <strong>JAUKS</strong> first made a name for himself in the bass house scene before taking, in 2024, a bold turn toward a <strong>darker, more powerful and emotionally driven hard techno</strong>, a style he defines with his signature: <strong class="quote">Dark Soul in Hard Beats</strong>.</p>
       <p>For the past six years, he has been shaping his world by blending heavy, direct basslines with deeply sensitive melodies, drawing from his bass music background and the pop-rock influences of his youth (Keane, U2, Coldplay). The result is a sound that is raw yet fragile, intense yet cinematic, with each track carrying a touch of nostalgia.</p>
       <p>On stage, <strong>no two JAUKS sets are alike</strong>. Each one is built as a journey: a hypnotic first glow, rising tension, kicks that hit hard… then, in the middle of the chaos, a melody breaks through and brings back a memory you thought was long gone. Between rage and melancholy, he makes the crowd dance while tightening their hearts, so that when the sun comes up, what remains is more than a night out: <strong class="quote">an emotion, an image, a nostalgia you carry home</strong>.</p>`,
-    st_streams:"Streams", st_countries:"Countries reached", st_followers:"Followers", st_supports:"Artist supports", live_lbl:"Live", src_ss:"Songstats data, all platforms — updated", src_auto:"Updated automatically",
+    st_streams:"Streams", st_countries:"Countries reached", st_followers:"Followers", st_supports:"Artist supports", live_lbl:"Live", src_ss:"Songstats data, all platforms · updated", src_auto:"SoundCloud, YouTube and Deezer followers updated automatically, other figures from the press kit, updated by hand", src_off:"Press kit figures", load_err:"Releases could not load. Listen to JAUKS on", load_err_dates:"Shows could not load. Every date is on", vid_play:"Play video", motion:"Pause animations",
     music_kicker:"Music", latest:"Latest release", listen_now:"Listen ↗", all:"All", disco:"Disco<em>graphy</em>",
-    remix_title:"Remixes <em>& edits</em>", remix_note:"SoundCloud exclusives — often free download", sc_btn:"Listen on SoundCloud ↗", free:"Free DL", new_tag:"New",
+    remix_title:"Remixes <em>& edits</em>", remix_note:"SoundCloud exclusives, often free to download", sc_btn:"Listen on SoundCloud ↗", free:"Free DL", new_tag:"New",
     labels_k:"Signed on",
     vid_kicker:"Behind the decks", vid_title:"Live <em>set</em>",
     live_kicker:"On stage", live_title:"Upcoming <em>shows</em>", tickets:"Tickets ↗", shotgun_btn:"Shotgun ↗",
@@ -562,7 +585,7 @@ const T = {
 <div class="top" id="top">
   <nav class="pill-nav" aria-label="Navigation">
     <a href="#home" class="logo" aria-label="JAUKS"><img src="images/logo.svg" alt="JAUKS"></a>
-    <div class="links" id="links" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
+    <div class="links" id="links">
       <a href="#bio" data-t="nav_bio"></a>
       <a href="#music" data-t="nav_music"></a>
       <a href="#live" data-t="nav_live"></a>
@@ -573,13 +596,14 @@ const T = {
       <button type="button" data-lang="fr" aria-pressed="false">FR</button>
       <button type="button" data-lang="en" aria-pressed="false">EN</button>
     </div>
-    <button class="burger" aria-label="Menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+    <button type="button" class="motion-btn" id="motionBtn" aria-pressed="false" aria-label="Pause">❚❚</button>
+    <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links">☰</button>
   </nav>
   <div class="socials-top" id="socialsTop"></div>
 </div>
 
 <header class="hero" id="home">
-  <div class="hero-bg" id="heroBg"></div>
+  <img class="hero-bg" id="heroBg" src="images/hero.jpg" alt="" width="1672" height="941" fetchpriority="high">
   <div class="grade" aria-hidden="true"></div>
   <div class="wrap">
     <h1>JAUKS</h1>
@@ -594,6 +618,7 @@ const T = {
   <div class="marquee" aria-hidden="true"><div class="track" id="mq"></div></div>
 </header>
 
+<main id="main">
 <section id="bio">
   <div class="wrap">
     <div class="bio-grid">
@@ -606,7 +631,7 @@ const T = {
     </div>
     <div class="stats reveal">
       <div><span class="live" id="liveStreams" hidden><i class="live-dot"></i><span data-t="live_lbl"></span></span><b class="count" id="stStreams">450K+</b><span data-t="st_streams"></span></div>
-      <div><span class="live" id="liveFollowers"><i class="live-dot"></i><span data-t="live_lbl"></span></span><b class="count" id="stFollowers">12K+</b><span data-t="st_followers"></span></div>
+      <div><span class="live" id="liveFollowers" hidden><i class="live-dot"></i><span data-t="live_lbl"></span></span><b class="count" id="stFollowers">12K+</b><span data-t="st_followers"></span></div>
       <div><b class="count" id="stCountries">120+</b><span data-t="st_countries"></span></div>
       <div><b class="count" id="stSupports">5000+</b><span data-t="st_supports"></span></div>
       <div id="stListenersBox" hidden><span class="live"><i class="live-dot"></i><span data-t="live_lbl"></span></span><b class="count" id="stListeners"></b><span data-t="st_listeners"></span></div>
@@ -655,9 +680,11 @@ const T = {
 <section id="video">
   <div class="wrap">
     <div class="head"><div><span class="kicker" data-t="vid_kicker"></span><h2 class="split" data-t="vid_title"></h2></div></div>
-    <div class="video" id="vid" role="button" tabindex="0" aria-label="Play" data-cursor="play">
-      <div class="playbig">▶</div>
-      <div class="cap" id="vidCap"></div>
+    <div class="video" id="vid">
+      <button type="button" class="vid-play" id="vidBtn" data-cursor="play" aria-label="Play">
+        <span class="playbig" aria-hidden="true">▶</span>
+        <span class="cap" id="vidCap"></span>
+      </button>
     </div>
   </div>
 </section>
@@ -734,6 +761,8 @@ const T = {
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="wrap">
     <img src="images/logo.svg" alt="JAUKS">
@@ -748,6 +777,7 @@ const $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const store = { get(k){ try { return localStorage.getItem(k); } catch { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch {} } };
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let PAUSED = false;
 const FINE = matchMedia('(pointer: fine)').matches;
 let LANG = 'fr', DATA = null, YEAR = 'all', PAST_YEAR = 'all', PAST_LIMIT = 12;
 const t = k => T[LANG][k] ?? k;
@@ -786,6 +816,16 @@ async function detectLang() {
 }
 $$('.lang button').forEach(b => b.addEventListener('click', () => { store.set('lang', b.dataset.lang); setLang(b.dataset.lang); }));
 
+/* ---------- Menu mobile + pause des animations ---------- */
+const links = $('#links'), burger = $('#burger'), motionBtn = $('#motionBtn');
+const setMenu = o => { links.classList.toggle('open', o); burger.setAttribute('aria-expanded', o); };
+burger.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+links.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && links.classList.contains('open')) { setMenu(false); burger.focus(); } });
+const setPaused = p => { PAUSED = p; document.documentElement.classList.toggle('paused', p); motionBtn.setAttribute('aria-pressed', p); motionBtn.textContent = p ? '▶' : '❚❚'; store.set('paused', p ? '1' : '0'); };
+motionBtn.addEventListener('click', () => setPaused(!PAUSED));
+setPaused(store.get('paused') === '1');
+
 function splitText(el) {
   const tmp = document.createElement('div'); tmp.innerHTML = el.innerHTML.replace(/<br\s*\/?>/gi, ' \n ');
   let i = 0, out = '';
@@ -805,6 +845,8 @@ function setLang(l) {
   LANG = l;
   document.documentElement.lang = l;
   $('#fLang').value = l;
+  motionBtn.setAttribute('aria-label', t('motion'));
+  $('#vidBtn')?.setAttribute('aria-label', t('vid_play'));
   $$('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
   $$('[data-t]').forEach(el => el.innerHTML = t(el.dataset.t));
   $$('h2.split').forEach(el => { el.dataset.raw ??= el.innerHTML; if (!el.dataset.t) el.innerHTML = el.dataset.raw; splitText(el); });
@@ -832,9 +874,15 @@ function card(r, kind) {
 /* ---------- Rendu ---------- */
 function renderAll() {
   $('#mq').innerHTML = ['f1','f2','f3','f4','f5'].map(c => `<span class="${c}">Dark Soul in Hard Beats</span><span class="sep">✦</span>`).join('').repeat(4);
-  $('#copy').textContent = `© ${new Date().getFullYear()} JAUKS — ${t('rights')}`;
+  $('#copy').textContent = `© ${new Date().getFullYear()} JAUKS. ${t('rights')}`;
   $('#agency').innerHTML = `${t('agency')}<b>${esc(SITE.booking.agency)}</b><a href="mailto:${esc(SITE.booking.email)}">${esc(SITE.booking.email)}</a>`;
-  if (!DATA) return;
+  if (!DATA) {
+    $('#statsSrc').textContent = t('src_off');
+    $('#featured').innerHTML = `<p class="empty">${t('load_err')} <a href="${esc(SITE.socials[2][1])}" target="_blank" rel="noopener">Spotify ↗</a></p>`;
+    $('#dates').innerHTML = `<p class="empty">${t('load_err_dates')} <a href="${esc(SITE.shotgun)}" target="_blank" rel="noopener">Shotgun ↗</a></p>`;
+    $('#moreFlyers').hidden = true;
+    return;
+  }
 
   // Stats (Songstats si la clé API est configurée)
   const s = DATA.stats || {};
@@ -844,6 +892,7 @@ function renderAll() {
   if (s.supports) $('#stSupports').textContent = s.supports;
   if (s.listeners) { $('#stListeners').textContent = compact(s.listeners); $('#stListenersBox').hidden = false; }
   $('#liveStreams').hidden = !s.songstats;
+  $('#liveFollowers').hidden = !s.songstats;
   const upd = DATA.updated ? new Date(DATA.updated).toLocaleString(t('locale'), { dateStyle: 'medium', timeStyle: 'short' }) : '';
   $('#statsSrc').textContent = `${s.songstats ? t('src_ss') : t('src_auto')} · ${upd}`;
 
@@ -856,7 +905,7 @@ function renderAll() {
       <div class="feat-info">
         <div class="k"><span class="live-dot"></span>${t('latest')}</div>
         <h3>${esc(f.title)}</h3>
-        <div class="meta">${esc(f.type)} — ${fmtDate(f.date, { day: 'numeric', month: 'long', year: 'numeric' })}</div>
+        <div class="meta">${esc(f.type)} · ${fmtDate(f.date, { day: 'numeric', month: 'long', year: 'numeric' })}</div>
         ${emb ? `<iframe src="${emb}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="${esc(f.title)}"></iframe>` : ''}
         <a class="btn acc mag" href="${esc(f.spotify || f.url)}" target="_blank" rel="noopener">${t('listen_now')}</a>
       </div>`;
@@ -951,7 +1000,8 @@ const secIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersect
     }
     const r = bioPic.getBoundingClientRect();
     if (r.bottom > 0 && r.top < innerHeight) bioPic.style.transform = `translateY(${(r.top / innerHeight) * -60}px)`;
-    mqX -= 1 + vel * .6; vel *= .9;
+    if (!PAUSED) mqX -= 1 + vel * .6;
+    vel *= .9;
     const half = mq.scrollWidth / 2;
     if (half && -mqX > half) mqX += half;
     mq.style.transform = `translateX(${mqX}px)`;
@@ -976,7 +1026,7 @@ car.addEventListener('click', e => { if (moved) { e.preventDefault(); moved = fa
 /* ---------- Contenu statique ---------- */
 $('#scBtn').href = 'https://soundcloud.com/jauks-music';
 $('#shotgunBtn').href = SITE.shotgun;
-$('#labelsRow').innerHTML = [...SITE.labels, ...SITE.labels, ...SITE.labels].map(([n,f,ig]) => `<a class="label-logo" href="https://www.instagram.com/${esc(ig)}/" target="_blank" rel="noopener" data-cursor="open" aria-label="${esc(n)} — Instagram"><img src="images/labels/${f}.png" alt="" loading="lazy"><span>${esc(n)}</span><i>↗</i></a>`).join('');
+$('#labelsRow').innerHTML = [...SITE.labels, ...SITE.labels, ...SITE.labels].map(([n,f,ig]) => `<a class="label-logo" href="https://www.instagram.com/${esc(ig)}/" target="_blank" rel="noopener" data-cursor="open" aria-label="${esc(n)}, Instagram"><img src="images/labels/${f}.png" alt="" loading="lazy"><span>${esc(n)}</span><i>↗</i></a>`).join('');
 $('#highlights').innerHTML = SITE.highlights.map(([n,c,img]) => `<li data-img="${esc(img)}"><b>${esc(n)}</b><span>${esc(c)}</span></li>`).join('');
 { const pv = $('#hlPreview');
   $$('#highlights li').forEach(li => {
@@ -988,7 +1038,7 @@ $('#bookBtn').href = `mailto:${SITE.booking.email}?subject=Booking%20JAUKS`;
 const half = Math.ceil(SITE.supports.length / 2);
 const supHTML = list => { const h = list.map(([n, f, ig]) => {
   const inner = `<img src="images/supports/${f}.jpg" alt="${esc(n)}" loading="lazy"><b>${esc(n)}</b>`;
-  return ig ? `<a class="sup" href="https://www.instagram.com/${esc(ig)}/" target="_blank" rel="noopener" data-cursor="open" aria-label="${esc(n)} — Instagram">${inner}</a>` : `<div class="sup">${inner}</div>`;
+  return ig ? `<a class="sup" href="https://www.instagram.com/${esc(ig)}/" target="_blank" rel="noopener" data-cursor="open" aria-label="${esc(n)}, Instagram">${inner}</a>` : `<div class="sup">${inner}</div>`;
 }).join(''); return h + h; };
 $('#supRow1').innerHTML = supHTML(SITE.supports.slice(0, half));
 $('#supRow2').innerHTML = supHTML(SITE.supports.slice(half));
@@ -997,8 +1047,7 @@ const vid = $('#vid'), yt = SITE.video.youtubeId;
 vid.style.backgroundImage = `url(images/video-cover.jpg)`;
 $('#vidCap').textContent = SITE.video.title;
 const playVid = () => { vid.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(yt)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(SITE.video.title)}"></iframe>`; };
-vid.addEventListener('click', playVid, { once: true });
-vid.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); playVid(); } }, { once: true });
+$('#vidBtn').addEventListener('click', () => { playVid(); vid.querySelector('iframe').focus(); });
 
 /* ---------- Formulaires (Netlify Forms) ---------- */
 const postForm = f => fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(f)).toString() }).then(r => { if (!r.ok) throw new Error(r.status); });
@@ -1053,7 +1102,7 @@ void main(){
   addEventListener('pointermove', e => { tx = e.clientX / innerWidth; ty = 1 - e.clientY / innerHeight; });
   const t0 = performance.now();
   (function loop() {
-    if (!document.hidden) {
+    if (!document.hidden && !PAUSED) {
       mx += (tx - mx) * .03; my += (ty - my) * .03;
       sc += (scrollY / innerHeight * .25 - sc) * .05;
       gl.uniform2f(uR, cv.width, cv.height); gl.uniform2f(uM, mx, my);
@@ -1073,7 +1122,7 @@ if (!RM) {
   const P = Array.from({ length: 45 }, () => ({ x: Math.random(), y: Math.random(), r: Math.random() * 1.6 + .3, s: Math.random() * .00025 + .00008, a: Math.random() * .35 + .05, w: Math.random() * 6.28 }));
   (function dust() {
     cx.clearRect(0, 0, W, H);
-    P.forEach(p => { p.y -= p.s; p.w += .01; if (p.y < -.02) { p.y = 1.02; p.x = Math.random(); }
+    P.forEach(p => { if (!PAUSED) { p.y -= p.s; p.w += .01; } if (p.y < -.02) { p.y = 1.02; p.x = Math.random(); }
       cx.beginPath(); cx.arc((p.x + Math.sin(p.w) * .01) * W, p.y * H, p.r, 0, 6.28); cx.fillStyle = `rgba(220,240,245,${p.a})`; cx.fill(); });
     requestAnimationFrame(dust);
   })();
