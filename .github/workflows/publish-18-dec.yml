@@ -1,0 +1,24 @@
+name: Publication du 18 décembre (retour des crédits Netlify)
+
+# Le 18/12/2026 les crédits Netlify reviennent : un envoi vide relance la mise en ligne
+# de tout ce qui attendait. Ne fait rien les autres années ; ce fichier peut être supprimé ensuite.
+on:
+  schedule:
+    - cron: "0 12 18 12 *"   # 18 décembre, 12:00 UTC (13:00 à Paris)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relancer la mise en ligne Netlify
+        run: |
+          if [ "$(date -u +%Y)" != "2026" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "Pas cette année"; exit 0; fi
+          git config user.name "jauks-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "Publication après le retour des crédits Netlify"
+          git push
