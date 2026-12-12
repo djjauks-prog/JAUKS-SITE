@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11T21:57:50+00:00",
+ "updated": "2026-12-12T01:09:26+00:00",
  "stats": {
-  "followers": 12366,
+  "followers": 12367,
   "sources": {
-   "soundcloud": 5926,
+   "soundcloud": 5927,
    "youtube": 271,
    "deezer": 83,
    "autres": 6086
@@ -119,15 +119,6 @@
  ],
  "shows": [
   {
-   "date": "2026-12-11",
-   "time": "22:00",
-   "name": "Wake Up X Cage",
-   "city": "Strasbourg",
-   "country": "FR",
-   "url": "https://shotgun.live/fr/events/wake-up-x-cage",
-   "flyer": "images/flyers/wake-up-x-cage.jpg"
-  },
-  {
    "date": "2026-12-12",
    "time": "23:59",
    "name": "Nrv #19 : Jauks / Egone / See Rose",
@@ -138,6 +129,13 @@
   }
  ],
  "past_shows": [
+  {
+   "date": "2026-12-11",
+   "name": "Wake Up X Cage",
+   "venue": "Strasbourg",
+   "flyer": "images/flyers/wake-up-x-cage.jpg",
+   "url": "https://shotgun.live/fr/events/wake-up-x-cage"
+  },
   {
    "date": "2026-12-04",
    "name": "Frixion X Gønexyøn : So Juice, Vido, Jauks, Peekzt",
