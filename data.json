@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T21:57:50+00:00",
+ "updated": "2026-12-13T01:21:20+00:00",
  "stats": {
-  "followers": 12380,
+  "followers": 12382,
   "sources": {
-   "soundcloud": 5940,
+   "soundcloud": 5942,
    "youtube": 271,
    "deezer": 83,
    "autres": 6086
@@ -117,18 +117,15 @@
    "free": true
   }
  ],
- "shows": [
+ "shows": [],
+ "past_shows": [
   {
    "date": "2026-12-12",
-   "time": "23:59",
    "name": "Nrv #19 : Jauks / Egone / See Rose",
-   "city": "Rochecorbon",
-   "country": "FR",
-   "url": "https://shotgun.live/fr/events/nrv19",
-   "flyer": "images/flyers/nrv19.jpg"
-  }
- ],
- "past_shows": [
+   "venue": "Rochecorbon",
+   "flyer": "images/flyers/nrv19.jpg",
+   "url": "https://shotgun.live/fr/events/nrv19"
+  },
   {
    "date": "2026-12-11",
    "name": "Wake Up X Cage",
